@@ -151,6 +151,29 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
 }
 @media (max-width:759px){.proof .sep{display:none}nav{display:none}.bar .btn span{display:none}.bar .btn{padding:10px 12px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+.chips span{font-weight:700;font-size:15px;margin-right:4px}
+.chips a{background:#fff;border:1.5px solid var(--blue);color:var(--blue);padding:8px 14px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}
+.chips a:hover{background:var(--blue);color:#fff}
+.shot .note{left:auto;right:14px;bottom:16px;padding:12px 16px;line-height:1.25}
+.shot .note b{display:block;font:900 26px 'Archivo',sans-serif}
+.shot .note b .stars{font-size:15px;color:#e89a00;margin-left:4px}
+.shot .note small{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:3px}
+.svc .more{font-weight:700;color:var(--blue);text-decoration:none;font-size:15px}
+.svc .more:hover{text-decoration:underline}
+.signs{background:var(--ink);color:#fff}
+.signs .kicker{color:var(--ice)}
+.signs h2{max-width:18ch}
+.sg{list-style:none;margin-top:30px;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.2)}
+.sg li{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.sg b{display:block;font:800 21px 'Archivo',sans-serif;letter-spacing:-.01em}
+.sg span{color:#b6cfdc;font-size:16px}
+.signs .btn-wa{background:#19a85a}.signs .btn-wa:hover{background:#12803f}
+.gl{margin-top:20px;font-weight:600}.gl a{color:var(--blue)}
+.map{width:100%;height:240px;border:0;border-radius:12px;margin-top:20px;background:var(--frost)}
+@media (min-width:760px){.svc .more{grid-column:2;margin-top:-6px}.sg{grid-template-columns:1fr 1fr;column-gap:48px}.map{height:280px}}
+@media (min-width:760px){.sg li:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -188,11 +211,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
         </a>
         <a class="btn btn-line" href="tel:+529994072909">Llamar: 999 407 2909</a>
       </div>
+      <div class="chips" role="group" aria-label="¿Qué necesita?"><span>¿Qué necesita?</span>
+        <a href="https://wa.me/529994072909?text=Hola%2C%20quiero%20cotizar%20la%20instalaci%C3%B3n%20de%20un%20aire%20acondicionado">Instalar un equipo</a><a href="https://wa.me/529994072909?text=Hola%2C%20mi%20aire%20acondicionado%20tiene%20una%20falla%20y%20quiero%20que%20lo%20revisen">Reparar mi aire</a><a href="https://wa.me/529994072909?text=Hola%2C%20quiero%20cotizar%20el%20mantenimiento%20de%20mi%20aire%20acondicionado">Mantenimiento</a></div>
       <div class="proof"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 en Google</span><span class="sep" aria-hidden="true">|</span><span>9 reseñas de clientes</span></div>
     </div>
     <div class="shot">
       <img src="img/unidad-exterior.jpg" alt="Unidad exterior de minisplit instalada en una azotea, con la tubería forrada y ordenada" width="1000" height="632" fetchpriority="high">
-      <div class="note">Instalación hecha por Tecnoconfort</div>
+      <div class="note"><b>5.0 <span class="stars">★★★★★</span></b>9 reseñas en Google<small>Foto de una instalación de Tecnoconfort</small></div>
     </div>
   </div>
 </div>
@@ -214,12 +239,27 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
     <h2>Del minisplit al equipo central</h2>
     <p class="sub">Tecnoconfort atiende equipos de aire acondicionado de casa y de negocio, desde que se compran hasta que hay que mantenerlos.</p>
     <div class="svc">
-      <article><h3>Instalación</h3><p>Instalamos su equipo de aire acondicionado, sea un minisplit o un equipo central.</p></article>
-      <article><h3>Reparación</h3><p>Si su aire no enfría o falla, lo revisamos y lo arreglamos.</p></article>
-      <article><h3>Diagnóstico</h3><p>Revisamos qué le pasa a su equipo para saber qué hace falta.</p></article>
-      <article><h3>Mantenimiento</h3><p>Mantenimiento para que su equipo siga funcionando bien.</p></article>
-      <article><h3>Suministro de equipos</h3><p>También suministramos equipos de aire acondicionado.</p></article>
+      <article><h3>Instalación</h3><p>Instalamos su equipo de aire acondicionado, sea un minisplit o un equipo central.</p><a class="more" href="https://wa.me/529994072909?text=Hola%2C%20quiero%20cotizar%20la%20instalaci%C3%B3n%20de%20un%20aire%20acondicionado">Cotizar por WhatsApp</a></article>
+      <article><h3>Reparación</h3><p>Si su aire no enfría o falla, lo revisamos y lo arreglamos.</p><a class="more" href="https://wa.me/529994072909?text=Hola%2C%20mi%20aire%20acondicionado%20tiene%20una%20falla%20y%20quiero%20que%20lo%20revisen">Cotizar por WhatsApp</a></article>
+      <article><h3>Diagnóstico</h3><p>Revisamos qué le pasa a su equipo para saber qué hace falta.</p><a class="more" href="https://wa.me/529994072909?text=Hola%2C%20quiero%20que%20revisen%20mi%20aire%20acondicionado%20para%20saber%20qu%C3%A9%20le%20pasa">Cotizar por WhatsApp</a></article>
+      <article><h3>Mantenimiento</h3><p>Mantenimiento para que su equipo siga funcionando bien.</p><a class="more" href="https://wa.me/529994072909?text=Hola%2C%20quiero%20cotizar%20el%20mantenimiento%20de%20mi%20aire%20acondicionado">Cotizar por WhatsApp</a></article>
+      <article><h3>Suministro de equipos</h3><p>También suministramos equipos de aire acondicionado.</p><a class="more" href="https://wa.me/529994072909?text=Hola%2C%20quiero%20cotizar%20un%20equipo%20de%20aire%20acondicionado">Cotizar por WhatsApp</a></article>
     </div>
+  </div>
+</section>
+
+<section class="signs" id="senales">
+  <div class="wrap">
+    <p class="kicker">Cuándo llamar</p>
+    <h2>Señales de que su aire necesita revisión</h2>
+    <ul class="sg">
+      <li><b>No enfría como antes</b><span>El cuarto tarda mucho en bajar la temperatura o nunca lo logra.</span></li>
+      <li><b>Gotea agua dentro de casa</b><span>Puede ser un desagüe tapado o una falla en el equipo.</span></li>
+      <li><b>Hace ruidos raros</b><span>Golpeteos, zumbidos fuertes o vibración en la unidad.</span></li>
+      <li><b>Huele mal al encenderlo</b><span>Suele avisar que el equipo necesita limpieza.</span></li>
+      <li><b>El recibo de luz subió</b><span>Un equipo que trabaja de más gasta más.</span></li>
+    </ul>
+    <div class="cta"><a class="btn btn-wa" href="https://wa.me/529994072909?text=Hola%2C%20mi%20aire%20acondicionado%20tiene%20una%20falla%20y%20quiero%20que%20lo%20revisen">Pedir que lo revisen</a></div>
   </div>
 </section>
 
@@ -253,6 +293,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
       <figure class="card"><div class="stars" aria-hidden="true">★★★★★</div><p>“Excelente servicio, muy recomendados. Sus trabajadores, muy educados y respetuosos.”</p><figcaption class="who">Jerry Cetina<span>Reseña en Google · 5 estrellas</span></figcaption></figure>
       <figure class="card"><div class="stars" aria-hidden="true">★★★★★</div><p>“Servicio profesional y son sinceros ante todo.”</p><figcaption class="who">Irving Moreno<span>Reseña en Google · 5 estrellas</span></figcaption></figure>
     </div>
+    <p class="gl"><a href="https://www.google.com/maps/search/?api=1&query=Tecnoconfort+Cl.+143+690+San+Antonio+Xluch+II+M%C3%A9rida">Ver las 9 reseñas en Google Maps</a></p>
   </div>
 </section>
 
@@ -282,6 +323,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
         <tr class="closed"><td>Domingo</td><td>Cerrado</td></tr>
       </table>
       <p class="addr">Calle 143 #690 entre 80 y 80A, San Antonio Xluch II, 97290 Mérida, Yucatán.<br><a href="https://www.google.com/maps/search/?api=1&query=Tecnoconfort+Cl.+143+690+San+Antonio+Xluch+II+M%C3%A9rida">Ver en Google Maps</a></p>
+      <iframe class="map" title="Ubicación de Tecnoconfort en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=20.9219237,-89.6427741&z=16&output=embed"></iframe>
     </div>
     <div class="box">
       <h3>Cotice su aire acondicionado</h3>
