@@ -1,0 +1,2 @@
+shot.py: renderiza una pagina local (local.html) en escritorio 1280x800 y celular 390x844, imprime si hay desborde horizontal y errores, y guarda capturas. Uso: python3 shot.py /ruta/local.html /ruta/prefijo_  (necesita playwright + pillow)
+build_local_ejemplo.py: mete las fuentes como base64 en local.html para verla sin internet. Fuentes: npm i @fontsource/barlow-condensed @fontsource/public-sans (cambiar por las que use cada pagina).
