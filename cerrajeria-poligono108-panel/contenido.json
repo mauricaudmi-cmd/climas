@@ -1,0 +1,57 @@
+{
+  "titulo": "Cerrajero en Mérida para auto y casa",
+  "subtitulo": "Llaves con chip, duplicados y aperturas. En nuestro local o a domicilio.",
+  "aviso": "",
+  "telefono": "9991606902",
+  "horario": {
+    "semana_abre": "08:30",
+    "semana_cierra": "18:30",
+    "sabado_abre": "08:30",
+    "sabado_cierra": "15:30"
+  },
+  "foto_principal": "img/programando.webp",
+  "servicios": [
+    {
+      "titulo": "Me quedé afuera",
+      "texto": "Llaves olvidadas adentro o una chapa que no abre."
+    },
+    {
+      "titulo": "Duplicado de llaves",
+      "texto": "Copias de llaves de casa, candado y auto."
+    },
+    {
+      "titulo": "Chapas y cerraduras",
+      "texto": "Chapas de puerta, cerrojos y candados."
+    },
+    {
+      "titulo": "Switch de encendido",
+      "texto": "La llave no gira o el switch de su auto falla."
+    },
+    {
+      "titulo": "Pila del control",
+      "texto": "Para que el control de su auto vuelva a responder."
+    },
+    {
+      "titulo": "Servicio a domicilio",
+      "texto": "Mándenos su ubicación y le confirmamos si llegamos."
+    }
+  ],
+  "fotos": [
+    {
+      "foto": "img/maquina.webp",
+      "pie": "Máquina para cortar llaves"
+    },
+    {
+      "foto": "img/control.webp",
+      "pie": "Llave navaja y su circuito"
+    },
+    {
+      "foto": "img/controles.webp",
+      "pie": "Controles en el local"
+    },
+    {
+      "foto": "img/switch.webp",
+      "pie": "Switch de encendido desmontado"
+    }
+  ]
+}

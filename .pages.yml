@@ -1,0 +1,37 @@
+media:
+  input: cerrajeria-poligono108-panel/img
+  output: img
+content:
+  - name: pagina
+    label: Mi página
+    type: file
+    format: json
+    path: cerrajeria-poligono108-panel/contenido.json
+    fields:
+      - { name: aviso, label: "Aviso, promoción o precio (vacío = no sale)", type: string }
+      - { name: telefono, label: "Teléfono y WhatsApp (10 dígitos)", type: string }
+      - { name: titulo, label: "Título principal", type: string }
+      - { name: subtitulo, label: "Texto debajo del título", type: text }
+      - name: horario
+        label: "Horario (formato 24 h, ej. 18:30)"
+        type: object
+        fields:
+          - { name: semana_abre, label: "Lunes a viernes abre", type: string }
+          - { name: semana_cierra, label: "Lunes a viernes cierra", type: string }
+          - { name: sabado_abre, label: "Sábado abre", type: string }
+          - { name: sabado_cierra, label: "Sábado cierra", type: string }
+      - { name: foto_principal, label: "Foto principal (se ve en computadora)", type: image }
+      - name: servicios
+        label: "Servicios (son 6)"
+        type: object
+        list: { min: 6, max: 6 }
+        fields:
+          - { name: titulo, label: "Nombre", type: string }
+          - { name: texto, label: "Descripción", type: text }
+      - name: fotos
+        label: "Fotos de trabajos"
+        type: object
+        list: true
+        fields:
+          - { name: foto, label: "Foto", type: image }
+          - { name: pie, label: "Texto de la foto", type: string }
