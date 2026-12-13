@@ -46,7 +46,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:10px
 .wa{background:var(--verde);color:#fff}
 .btn:hover{filter:brightness(1.08)}
 :focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
-.hero{background:linear-gradient(rgba(14,26,36,.87),rgba(14,26,36,.95)),url(img/programando.webp) center/cover;color:#fff;padding:22px 0 26px}
+.hero{background:linear-gradient(rgba(14,26,36,.87),rgba(14,26,36,.95)),var(--foto,url(img/programando.webp)) center/cover;color:#fff;padding:22px 0 26px}
 .hero .w{display:grid;gap:30px}
 .estado{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;background:rgba(255,255,255,.1);border-radius:30px;padding:5px 12px;margin-bottom:12px}
 .estado i{width:9px;height:9px;border-radius:50%;background:#4be08f;flex:none}
@@ -297,7 +297,7 @@ fetch('contenido.json',{cache:'no-cache'}).then(function(r){return r.json()}).th
   document.querySelector('.datos li:last-child').lastChild.nodeValue='Desde las '+hora(H.semana_abre);
   document.querySelectorAll('details').forEach(function(q){if(q.querySelector('summary').textContent.indexOf('sábado')>-1)q.querySelector('p').textContent='Sábado de '+sb+'. Domingo está cerrado.'});estado()}
  document.querySelectorAll('.serv .s').forEach(function(el,i){var v=(c.servicios||[])[i];if(v){if(v.titulo)el.querySelector('h3').textContent=v.titulo;if(v.texto)el.querySelector('p').textContent=v.texto}});
- if(c.foto_principal){document.querySelector('.foto img').src=c.foto_principal}
+ if(c.foto_principal){document.querySelector(".foto img").src=c.foto_principal;document.querySelector(".hero").style.setProperty("--foto","url('"+encodeURI(c.foto_principal)+"')")}
  if(c.fotos&&c.fotos.length){var g=document.querySelector('.gal');g.textContent='';c.fotos.forEach(function(f){if(!f.foto)return;var fig=document.createElement('figure'),im=new Image(),cap=document.createElement('figcaption');im.src=f.foto;im.alt=f.pie||'Foto del negocio';im.loading='lazy';cap.textContent=f.pie||'';fig.append(im,cap);g.append(fig)})}
 }).catch(function(){});
 estado();

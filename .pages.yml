@@ -20,7 +20,7 @@ content:
           - { name: semana_cierra, label: "Lunes a viernes cierra", type: string }
           - { name: sabado_abre, label: "Sábado abre", type: string }
           - { name: sabado_cierra, label: "Sábado cierra", type: string }
-      - { name: foto_principal, label: "Foto principal (se ve en computadora)", type: image }
+      - { name: foto_principal, label: "Foto principal", type: image }
       - name: servicios
         label: "Servicios (son 6)"
         type: object
