@@ -17,7 +17,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;white-space:nowrap}
 @keyframes shine{0%,70%{left:-60px}100%{left:130%}}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .hero{background:var(--wall);margin-top:-68px;padding:96px 0 56px;border-radius:0 0 34px 34px}
-.hero .w{display:grid;gap:34px;grid-template-columns:1.05fr .95fr;align-items:center}
+.hero .w{display:grid;gap:34px;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center}
 h1{font-size:clamp(46px,8.4vw,92px);text-transform:uppercase}
 .hero p{margin:18px 0 24px;font-size:20px;max-width:30em}
 .shot{aspect-ratio:4/3;border-radius:22px;overflow:hidden;border:6px solid #fff;box-shadow:0 26px 50px -24px #15265caa;animation:damp 1.4s both}
@@ -43,7 +43,7 @@ footer{background:var(--navy);color:#fff;padding:36px 0;font-size:15px}footer a{
 .bar{position:fixed;left:10px;right:10px;bottom:10px;z-index:30;display:none;gap:10px}.bar .btn{flex:1;box-shadow:0 10px 24px -10px #000a}
 .js .rv{opacity:0;transform:translateY(34px);transition:opacity .6s,transform .7s cubic-bezier(.2,1.6,.4,1)}.js .rv.in{opacity:1;transform:none}
 :focus-visible{outline:3px solid var(--door);outline-offset:3px}
-@media(max-width:800px){.hero{padding-top:84px}.hero .w,.where,.sign,.revs,form{grid-template-columns:1fr}.shot{order:-1;aspect-ratio:16/11}
+@media(max-width:800px){.hero{padding-top:84px}.hero .w,.where,.sign,.revs,form{grid-template-columns:minmax(0,1fr)}h1{font-size:9.4vw}.shot{order:-1;aspect-ratio:16/11}
 .gal figure,.gal figure:nth-child(-n+2){grid-column:span 6}.bar{display:flex}header .btn{font-size:14px;padding:0 12px}.brand{font-size:17px}.cta .btn{flex:1;padding:0 16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style></head><body>
