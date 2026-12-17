@@ -251,8 +251,8 @@ function key(i){var s=i.currentSrc||i.src;return s.split("/").pop().split("=")[0
 function run(){document.querySelectorAll(".nbadge").forEach(function(e){e.remove()});
 var map={},n=0,imgs=document.querySelectorAll("img");
 imgs.forEach(function(i){var b=i.getBoundingClientRect();if(b.width<80||b.height<60)return;
-var k=key(i);if(!map[k])map[k]=++n;
-var d=document.createElement("div");d.className="nbadge";d.textContent=map[k];
+var m=++n;
+var d=document.createElement("div");d.className="nbadge";d.textContent=m;
 var left=b.left+window.scrollX+(i.parentElement.className=="sr"?Math.round(b.width*0.2):10);
 d.style.cssText="position:absolute;z-index:99999;pointer-events:none;width:46px;height:46px;border-radius:50%;background:#D7261E;color:#fff;border:3px solid #fff;font:800 26px/40px Arial,sans-serif;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.5);left:"+left+"px;top:"+(b.top+window.scrollY+10)+"px";
 document.body.appendChild(d)})}
