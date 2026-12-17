@@ -167,6 +167,32 @@ html,body{overflow-x:clip}
 .ej{background:var(--soft)}.ej .eg{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:1.2rem}.ej img{width:100%;height:170px;object-fit:cover;border-radius:6px}
 .ej .nota{display:inline-block;background:#fff;border:2px dashed var(--acc);color:var(--ink);font-weight:600;padding:.6rem .9rem;border-radius:6px;margin-top:.6rem}
 @media(max-width:860px){.rail .tr{grid-template-columns:1fr 1fr!important}.rail .tr img:nth-child(3){grid-column:span 2}.ej .eg{grid-template-columns:1fr 1fr}.ej img{height:130px}}
+
+.util{background:#E4EEDD;color:var(--ink)}.util a,.util span{color:var(--ink)!important}
+.hd{box-shadow:none;border-bottom:1px solid #DDE7D5}.hd .wrap{justify-content:space-between}
+.hd .brand{margin:0;font:700 1.5rem var(--hf);letter-spacing:0;font-style:italic}
+.sh{background:#14301F;color:#fff;overflow:hidden;padding-bottom:5.5rem}
+.sh::before{content:"";position:absolute;inset:0;background:url(https://lh3.googleusercontent.com/grass-cs/AL4_8WjnvGRiT2Zl8L1vaa1cr-DRv5rL9PI7MRVhI0mdCOK9uDnE8Wf22ZU72W4CcE83Csl7OulwciAPFxVLnlQtpQ46S2AJv2x1yLR3u17Wadntg_-UbBKw-Ja6BidBsMmP8Fa3EYMR=w1200-h900-c-rw) center 60%/cover;animation:zm 24s ease-out both;transform-origin:50% 60%}
+.sh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,38,24,.55),rgba(14,38,24,.78))}
+@keyframes zm{from{transform:scale(1)}to{transform:scale(1.12)}}
+.sh .sg{position:relative;z-index:2;display:block;min-height:0}
+.sh .sr{display:none}
+.sh .sl{align-items:center;text-align:center;padding:5rem 0 3.2rem;max-width:860px;margin:0 auto}
+.sh .strap{background:transparent;border:1.5px solid rgba(255,255,255,.7);border-radius:99px;align-self:center;padding:.35rem 1.1rem;letter-spacing:.04em;text-transform:none;font-weight:600;color:#fff}
+.sh .sl h1{color:#fff;font-size:clamp(2.6rem,6vw,4.8rem);font-weight:700;line-height:1.05}
+.sh .sl ul{justify-items:center;color:#fff;font-size:1.1rem}.sh .sl ul li{color:#fff}
+.sh .sl ul li::before{background:var(--acc2)!important;color:var(--ink)!important}
+.sh .cta-row2{justify-content:center}
+.sh .btn.ghost{border-color:#fff;color:#fff;background:transparent}
+.sh .trust{color:#fff;margin-top:1rem}
+.tiles{gap:16px;box-shadow:none;margin-top:-3.2rem;z-index:5}
+.tile{background:#fff;color:var(--ink);border-radius:22px;box-shadow:0 14px 34px -14px rgba(20,48,31,.35);padding:1.5rem 1.3rem;text-align:left}
+.tile:hover{background:var(--acc2)}.tile i{background:var(--acc2);color:var(--acc);border-radius:50%}.tile i svg{stroke:var(--acc)}
+.tile small{opacity:.7}
+#servicios{background:#fff}
+#srv .scard,#srv a,#trabajos img{border-radius:22px}
+.h2{font-weight:700}
+@media(max-width:760px){.sh .sl{padding:3rem 0 2rem}.tiles{grid-template-columns:1fr 1fr}}
 </style></head><body>
 <div class="prog" id="prog"></div>
 <div class="util"><div class="wrap"><span>Compra en tienda, retiro y entrega a domicilio</span><span class="ua">Calle 13 y Calle 10, Montebello, 97113 Mérida, Yucatán</span><a href="tel:+529995018557">Tel. 999 501 8557</a></div></div>
