@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RM Desarrollos | Proyectos con plusvalía en Mérida y Tulum</title>
+<meta name="description" content="17 años desarrollando proyectos en la península de Yucatán. Preventas exclusivas en Mérida y Tulum.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Hanken+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<style>
+:root{--stone:#ECEDE9;--paper:#F7F7F4;--ink:#1A1E1C;--soft:#5B625E;--crema:#C9B48C;--chukum:#2E4A3F;--line:#1a1e1c22;
+--d:'Bodoni Moda',Georgia,serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--s);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.w{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.disp{font-family:var(--d);font-weight:400;letter-spacing:-.015em;line-height:.98}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--s);font-weight:600;font-size:16px;padding:15px 26px;border-radius:999px;background:var(--chukum);color:#fff;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:#1f362d}.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}.btn.ghost:hover{background:#ffffff1a}
+.btn.light{background:#fff;color:var(--ink)}.btn.light:hover{background:var(--crema)}
+
+/* header */
+.hd{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,color .3s;color:#fff}
+.hd.solid{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.hd .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.08em;font-size:15px}
+.logo img{height:34px;transition:filter .3s}.hd.solid .logo img{filter:invert(1)}
+.hd nav{display:flex;gap:30px;font-size:15px}.hd nav a{opacity:.85}.hd nav a:hover{opacity:1}
+.hd .btn{padding:11px 20px;font-size:15px}.hd:not(.solid) .btn{background:#fff;color:var(--ink)}
+
+/* hero slideshow */
+.hero{position:relative;height:100svh;min-height:620px;color:#fff;overflow:hidden;background:#111}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 7s linear}
+.slide.on img{transform:scale(1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0f0dcc 0%,#0b0f0d55 45%,#0b0f0d00 75%),linear-gradient(0deg,#0b0f0daa,#0b0f0d00 40%)}
+.hero .in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.hero .yrs{font-size:15px;letter-spacing:.04em;margin-bottom:20px;display:flex;align-items:center;gap:14px}
+.hero .yrs:before{content:"";width:46px;height:1px;background:var(--crema)}
+.hero h1{font-size:clamp(56px,8.6vw,132px);max-width:900px}
+.hero h1 em{font-style:italic;color:var(--crema)}
+.hero p.lead{max-width:520px;font-size:clamp(17px,1.4vw,20px);margin:26px 0 34px;color:#ffffffdd}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(24px);animation:rv 1s cubic-bezier(.2,.7,.2,1) forwards}
+.reveal.d1{animation-delay:.15s}.reveal.d2{animation-delay:.3s}.reveal.d3{animation-delay:.45s}
+@keyframes rv{to{opacity:1;transform:none}}
+.idx{position:absolute;z-index:3;left:0;right:0;bottom:0}
+.idx .w{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.idx button{all:unset;cursor:pointer;padding:18px 18px 26px 0;border-top:1px solid #ffffff40;position:relative;color:#ffffffaa;transition:color .3s}
+.idx button:before{content:"";position:absolute;top:-1px;left:0;height:2px;width:0;background:var(--crema)}
+.idx button.on{color:#fff}.idx button.on:before{animation:bar 6s linear forwards}
+@keyframes bar{to{width:100%}}
+.idx small{display:block;font-size:13px;letter-spacing:.04em}
+.idx b{font-family:var(--d);font-weight:400;font-size:clamp(19px,2vw,26px)}
+
+section{padding:clamp(80px,11vw,150px) 0}
+.eb{font-size:14px;letter-spacing:.04em;color:var(--soft);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.eb:before{content:"";width:30px;height:1px;background:var(--crema)}
+h2.disp{font-size:clamp(42px,5.6vw,84px)}
+h2.disp em{font-style:italic;color:var(--chukum)}
+
+/* nosotros */
+.us{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(36px,7vw,110px);align-items:end}
+.us .big{font-family:var(--d);font-size:clamp(26px,2.6vw,38px);line-height:1.25}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(50px,7vw,90px);border-top:1px solid var(--line)}
+.trio div{padding:28px 28px 0 0}
+.trio h3{font-family:var(--d);font-weight:400;font-size:28px;margin-bottom:10px}
+.trio p{color:var(--soft);font-size:16px}
+.trio .n{font-family:var(--d);font-size:72px;line-height:1;color:var(--chukum)}
+
+/* proyectos */
+.pr{background:var(--stone)}
+.prhead{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}
+.prhead p{max-width:380px;color:var(--soft)}
+.proj{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(30px,4vw,50px) 0;border-top:1px solid var(--line)}
+.proj:nth-of-type(even) .ph{order:2}
+.ph{overflow:hidden;aspect-ratio:16/11;background:#ccc}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.proj:hover .ph img{transform:scale(1.04)}
+.st{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.03em;color:var(--chukum);border:1px solid var(--chukum);padding:5px 12px;border-radius:999px;margin-bottom:18px}
+.proj h3{font-family:var(--d);font-weight:400;font-size:clamp(44px,5vw,76px);line-height:1}
+.proj .loc{font-size:16px;color:var(--soft);margin:8px 0 18px}
+.proj p.d{max-width:460px;margin-bottom:22px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px 30px;margin-bottom:24px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts b{display:block;font-family:var(--d);font-size:30px;font-weight:400;line-height:1}
+.facts span{font-size:13px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tags span{font-size:14px;background:var(--paper);padding:6px 13px;border-radius:999px}
+.lk{font-weight:600;border-bottom:1px solid currentColor;padding-bottom:2px}
+.lk:hover{color:var(--chukum)}
+.pacts{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.disc{font-size:13px;color:var(--soft);margin-top:30px}
+
+/* 360 */
+.m3{background:var(--chukum);color:#fff;overflow:hidden}
+.m3 .g{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,6vw,90px);align-items:center}
+.m3 .eb{color:#ffffffaa}.m3 h2 em{color:var(--crema)}
+.m3 p{color:#ffffffcc;max-width:460px;margin-top:22px}
+.ring{position:relative;width:100%;max-width:560px;aspect-ratio:1;margin-left:auto}
+.ring svg{width:100%;height:100%;overflow:visible}
+.ring .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+.ring .c b{font-family:var(--d);font-weight:400;font-size:clamp(70px,9vw,128px);line-height:.9}
+.ring .c span{font-size:15px;color:#ffffffbb;max-width:180px;margin-top:8px;min-height:46px}
+.seg{cursor:pointer;transition:opacity .3s}
+.seg path{transition:fill .3s}
+.lbl{font-family:var(--s);font-size:13px;fill:#ffffffcc}
+.mstone{margin-top:28px;display:flex;gap:18px;align-items:center}
+.mstone i{width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#f3ead6,#c9b48c 70%);flex:none}
+.mstone span{font-size:15px;color:#ffffffcc}
+
+/* casos */
+.cs .grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(160px,17vw,250px);gap:12px;margin-top:clamp(40px,5vw,64px)}
+.cs figure{position:relative;overflow:hidden;background:#ddd}
+.cs figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.cs figure:hover img{transform:scale(1.05)}
+.cs figcaption{position:absolute;left:0;bottom:0;right:0;padding:40px 18px 14px;color:#fff;background:linear-gradient(transparent,#000a);font-family:var(--d);font-size:clamp(20px,2vw,28px)}
+.g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3}.g3{grid-column:span 3}.g4{grid-column:span 2}.g5{grid-column:span 2}.g6{grid-column:span 2}
+.beach{margin-top:12px;background:var(--stone);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:clamp(26px,3vw,40px)}
+.beach small{color:var(--chukum);font-weight:600;font-size:14px}
+.beach h3{font-family:var(--d);font-weight:400;font-size:clamp(28px,3vw,42px)}
+
+/* brokers */
+.bk{padding:0}
+.bk .box{display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:#fff}
+.bk .tx{padding:clamp(40px,6vw,90px)}
+.bk .eb{color:#ffffffaa}
+.bk p{color:#ffffffcc;max-width:440px;margin:20px 0 30px}
+.bk img{width:100%;height:100%;object-fit:cover;min-height:340px}
+
+/* contacto */
+.ct .g{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,100px);align-items:start}
+.cdata{margin-top:36px;display:grid;gap:22px}
+.cdata small{display:block;font-size:13px;color:var(--soft);letter-spacing:.03em}
+.cdata a,.cdata p{font-size:20px;font-family:var(--d)}
+.cdata a:hover{color:var(--chukum)}
+.quiz{background:var(--stone);padding:clamp(26px,3.4vw,46px);min-height:470px;display:flex;flex-direction:column}
+.qtop{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);margin-bottom:12px}
+.qbar{height:2px;background:var(--line);margin-bottom:28px}.qbar i{display:block;height:100%;background:var(--chukum);transition:width .45s}
+.quiz h3{font-family:var(--d);font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1.1;margin-bottom:22px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts button{font:inherit;font-size:16px;text-align:left;padding:18px;background:var(--paper);border:1px solid transparent;cursor:pointer;transition:.2s;color:var(--ink);min-height:74px}
+.opts button:hover{border-color:var(--chukum)}
+.qs{animation:qin .4s cubic-bezier(.2,.7,.2,1)}@keyframes qin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.back{margin-top:16px;background:none;border:0;font:inherit;font-size:15px;color:var(--soft);cursor:pointer;align-self:flex-start}
+.msg{background:var(--paper);padding:16px 18px;border-left:2px solid var(--chukum);margin-bottom:22px;font-size:16px}
+
+footer{background:var(--ink);color:#ffffffaa;padding:50px 0 110px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:30px}
+.fab{position:fixed;right:20px;bottom:20px;z-index:50;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px #0004;animation:pl 2.8s infinite}
+.fab svg{width:32px;height:32px;fill:#fff}
+@keyframes pl{0%{box-shadow:0 0 0 0 #25d36688,0 10px 30px #0004}70%{box-shadow:0 0 0 18px #25d36600,0 10px 30px #0004}100%{box-shadow:0 0 0 0 #25d36600,0 10px 30px #0004}}
+
+@media(max-width:900px){
+ .hd nav{display:none}
+ .us,.proj,.m3 .g,.bk .box,.ct .g{grid-template-columns:1fr}
+ .proj:nth-of-type(even) .ph{order:0}
+ .trio{grid-template-columns:1fr}.trio div{padding:24px 0;border-bottom:1px solid var(--line)}
+ .idx .w{grid-template-columns:1fr 1fr}.idx button{padding:12px 12px 16px 0}
+ .hero .in{justify-content:flex-start;padding-top:120px}
+ .ring{margin:0 auto}
+ .cs .grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+ .g1{grid-column:span 2;grid-row:span 1}.g2,.g3,.g4,.g5,.g6{grid-column:span 1}
+ .bk img{min-height:240px;order:-1}
+ .opts{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+:focus-visible{outline:2px solid var(--crema);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd"><div class="w">
+  <a class="logo" href="#"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png" alt="">RM DESARROLLOS</a>
+  <nav><a href="#nosotros">Nosotros</a><a href="#proyectos">Proyectos</a><a href="#modelo">Modelo 360</a><a href="#casos">Casos de éxito</a><a href="#brokers">Brokers</a></nav>
+  <a class="btn" href="#contacto">Cotizar</a>
+</div></header>
+
+<main>
+<div class="hero" id="hero">
+  <div class="slide on"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png" alt="M.I.N.A, Temozón"></div>
+  <div class="slide"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg" alt="Parque Tixpehual"></div>
+  <div class="slide"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2.png" alt="María Tulum"></div>
+  <div class="slide"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/CONJUNTO_VISTA-PAJARO-03-scaled.jpg" alt="Lula Sanctuary"></div>
+  <div class="in"><div class="w">
+    <div class="yrs reveal">17 años en la península de Yucatán</div>
+    <h1 class="disp reveal d1">RM es <em>tu hogar</em></h1>
+    <p class="lead reveal d2">Planeamos, diseñamos y construimos proyectos con alta plusvalía en Mérida y Tulum. Hoy tenemos preventas exclusivas abiertas.</p>
+    <div class="ctas reveal d3"><a class="btn light" href="#contacto">Quiero información por WhatsApp</a><a class="btn ghost" href="#proyectos">Ver proyectos</a></div>
+  </div></div>
+  <div class="idx"><div class="w" id="idx">
+    <button class="on" data-i="0"><small>Mérida</small><b>M.I.N.A</b></button>
+    <button data-i="1"><small>Yucatán</small><b>Parque Tixpehual</b></button>
+    <button data-i="2"><small>Tulum</small><b>María Tulum</b></button>
+    <button data-i="3"><small>Tulum</small><b>Lula Sanctuary</b></button>
+  </div></div>
+</div>
+
+<section id="nosotros"><div class="w">
+  <div class="us">
+    <div><div class="eb">Nosotros</div><h2 class="disp">Proyectos que ganan <em>valor</em> con los años</h2></div>
+    <p class="big">Convertimos sus sueños en realidad con proyectos que garantizan alta plusvalía, para que su compra sea también una sólida inversión.</p>
+  </div>
+  <div class="trio">
+    <div><div class="n">17</div><p>años desarrollando proyectos icónicos en la península de Yucatán.</p></div>
+    <div><h3>Misión</h3><p>Desarrollar proyectos inmobiliarios que enriquezcan y satisfagan las necesidades de nuestros inversionistas, en los lugares con más plusvalía de la península.</p></div>
+    <div><h3>Visión</h3><p>Ser reconocidos por nuestro compromiso con la planeación, la innovación y el diseño, adecuándonos a lo que piden el mercado y nuestros clientes.</p></div>
+  </div>
+</div></section>
+
+<section class="pr" id="proyectos"><div class="w">
+  <div class="prhead"><div><div class="eb">Proyectos en desarrollo</div><h2 class="disp">Preventas <em>exclusivas</em></h2></div><p>Proyectos en etapa de preventa en Mérida y Tulum. Pregúntenos por disponibilidad y condiciones.</p></div>
+
+  <article class="proj">
+    <div class="ph"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png" alt="Fachada de M.I.N.A"></div>
+    <div>
+      <span class="st">Preventa</span>
+      <h3>M.I.N.A</h3><div class="loc">Temozón Centro, Mérida</div>
+      <div class="facts"><div><b>76</b><span>departamentos</span></div><div><b>39–65</b><span>m² por unidad</span></div><div><b>4</b><span>niveles</span></div></div>
+      <div class="tags"><span>Cowork</span><span>Alberca en azotea</span><span>Cava</span><span>Pet park</span><span>Carga para autos eléctricos</span><span>Locales comerciales</span></div>
+      <div class="pacts"><a class="btn" href="#" data-wa="M.I.N.A">Pedir información</a><a class="lk" href="https://www.minatemozon.com/" target="_blank" rel="noopener">Sitio del proyecto</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="ph"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg" alt="Parque Tixpehual"></div>
+    <div>
+      <span class="st">Preventa</span>
+      <h3>Parque Tixpehual</h3><div class="loc">Tixpéhual, Yucatán</div>
+      <p class="d">Uno de nuestros proyectos en preventa en Yucatán. Escríbanos y le mandamos la información por WhatsApp.</p>
+      <div class="pacts"><a class="btn" href="#" data-wa="Parque Tixpehual">Pedir información</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="ph"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2.png" alt="María Tulum"></div>
+    <div>
+      <span class="st">Preventa</span>
+      <h3>María Tulum</h3><div class="loc">Tulum, Quintana Roo</div>
+      <p class="d">Nuestro desarrollo en Tulum para vivir o invertir en la Riviera Maya.</p>
+      <div class="pacts"><a class="btn" href="#" data-wa="María Tulum">Pedir información</a><a class="lk" href="https://www.instagram.com/tulum_maria/" target="_blank" rel="noopener">Ver en Instagram</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="ph"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/CONJUNTO_VISTA-PAJARO-03-scaled.jpg" alt="Vista aérea de Lula Sanctuary"></div>
+    <div>
+      <span class="st">Preventa</span>
+      <h3>Lula Sanctuary</h3><div class="loc">Francisco Uh May, Tulum</div>
+      <p class="d">Terrenos residenciales dentro de un santuario natural, donde la selva se conserva como parte del proyecto.</p>
+      <div class="tags"><span>Casa club con albercas</span><span>Gimnasio</span><span>Pádel</span><span>Temazcal y yoga</span><span>Club infantil</span><span>Mercado orgánico</span></div>
+      <div class="pacts"><a class="btn" href="#" data-wa="Lula Sanctuary">Pedir información</a><a class="lk" href="https://lulasanctuary.com/" target="_blank" rel="noopener">Sitio del proyecto</a></div>
+    </div>
+  </article>
+  <p class="disc">Imágenes ilustrativas. Disponibilidad sujeta a cambios.</p>
+</div></section>
+
+<section class="m3" id="modelo"><div class="w g">
+  <div>
+    <div class="eb">Cómo trabajamos</div>
+    <h2 class="disp">Modelo <em>360</em></h2>
+    <p>Hacemos todo el ciclo con el mismo equipo: desde la producción de los materiales hasta la administración hotelera de las unidades. Usted trata con una sola empresa de principio a fin.</p>
+    <div class="mstone"><i></i><span>Producimos nuestro propio mármol Crema Maya.</span></div>
+  </div>
+  <div class="ring"><svg viewBox="-260 -260 520 520" id="ring" role="img" aria-label="Las 7 etapas del Modelo 360"></svg>
+    <div class="c"><b>360</b><span id="rtx">Toque una etapa</span></div></div>
+</div></section>
+
+<section class="cs" id="casos"><div class="w">
+  <div class="prhead" style="margin-bottom:0"><div><div class="eb">Casos de éxito</div><h2 class="disp">Lo que ya <em>construimos</em></h2></div><p>Algunos de los proyectos que ya entregamos.</p></div>
+  <div class="grid">
+    <figure class="g1"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/20240322_115029-copia2-scaled.jpg" alt="Kinish"><figcaption>Kinish</figcaption></figure>
+    <figure class="g2"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/catalina-1.jpg" alt="Catalina"><figcaption>Catalina</figcaption></figure>
+    <figure class="g3"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AURORA-FACHADA-01.jpg" alt="Departamentos Aurora"><figcaption>Departamentos Aurora</figcaption></figure>
+    <figure class="g4"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA.jpeg" alt="Tanaj"><figcaption>Tanaj</figcaption></figure>
+    <figure class="g5"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/BUSINESS-CENTER_FACHADA-1.jpg" alt="Business Center"><figcaption>Business Center</figcaption></figure>
+    <figure class="g6"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/barlovento.jpg" alt="Barlovento"><figcaption>Barlovento</figcaption></figure>
+  </div>
+  <div class="beach"><div><small>Próximamente</small><h3>Nuestro proyecto Beachfront</h3></div><a class="btn" href="#" data-wa="el proyecto Beachfront">Avísenme primero</a></div>
+</div></section>
+
+<section class="bk" id="brokers"><div class="box">
+  <div class="tx"><div class="eb">Brokers</div><h2 class="disp" style="font-size:clamp(40px,4.6vw,68px)">¿Es asesor inmobiliario?</h2><p>Comercialice nuestros proyectos. En el área de brokers encuentra la información de cada desarrollo.</p><a class="btn light" href="https://rmdesarrollos.com.mx/brokers/" target="_blank" rel="noopener">Entrar al área de brokers</a></div>
+  <img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/BUSINESS-CENTER_FACHADA-1.jpg" alt="">
+</div></section>
+
+<section class="ct" id="contacto"><div class="w g">
+  <div>
+    <div class="eb">Contacto</div>
+    <h2 class="disp">Encuentre su <em>proyecto</em></h2>
+    <div class="cdata">
+      <div><small>Teléfono y WhatsApp</small><a href="tel:+529993154340">999 315 4340</a></div>
+      <div><small>Correo</small><a href="mailto:ventas@rmdesarrollos.com.mx">ventas@rmdesarrollos.com.mx</a></div>
+      <div><small>Oficinas</small><p>Calle 1G #257 x 36 y 38, Col. Campestre, 97120 Mérida, Yucatán</p></div>
+      <div><a class="lk" style="font-family:var(--s);font-size:16px" href="https://maps.google.com/?q=Calle+1G+257+Campestre+Merida+Yucatan" target="_blank" rel="noopener">Cómo llegar a la oficina</a></div>
+    </div>
+  </div>
+  <div class="quiz" id="quiz"></div>
+</div></section>
+</main>
+
+<footer><div class="w"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png" alt="RM Desarrollos"><span>© RM Desarrollos · Mérida, Yucatán</span><span>Imágenes ilustrativas</span></div></footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.8-.4z"/></svg></a>
+
+<script>
+const WA='529993154340',BASE='Hola, vi la página de RM Desarrollos y quiero información.';
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+document.getElementById('fab').href=wa(BASE);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa('Hola, quiero información de '+a.dataset.wa+'.');a.target='_blank';a.rel='noopener'});
+
+/* header */
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>innerHeight*.75),{passive:true});
+
+/* slideshow */
+const sl=[...document.querySelectorAll('.slide')],bt=[...document.querySelectorAll('#idx button')];let cur=0,tm;
+function go(i){cur=i;sl.forEach((s,k)=>s.classList.toggle('on',k==i));bt.forEach((b,k)=>{b.classList.remove('on');void b.offsetWidth;b.classList.toggle('on',k==i)});clearTimeout(tm);tm=setTimeout(()=>go((cur+1)%4),6000)}
+bt.forEach(b=>b.onclick=()=>go(+b.dataset.i));go(0);
+
+/* anillo 360 */
+const st=[['Materiales','Producimos materiales como el mármol Crema Maya.'],['Construcción','Construimos cada proyecto.'],['Equipación','Equipamos cada unidad.'],['Amoblamiento','Amueblamos las unidades.'],['Decoración','Decoramos los espacios.'],['Venta','Comercializamos las unidades.'],['Administración','Administramos las unidades como hotel.']];
+const svg=document.getElementById('ring'),R1=170,R2=225,N=7,gap=2.2,rtx=document.getElementById('rtx');
+const pt=(r,a)=>[r*Math.cos(a),r*Math.sin(a)];let h='';
+st.forEach((s,i)=>{const a0=(-90+i*360/N+gap/2)*Math.PI/180,a1=(-90+(i+1)*360/N-gap/2)*Math.PI/180;
+ const [x0,y0]=pt(R2,a0),[x1,y1]=pt(R2,a1),[x2,y2]=pt(R1,a1),[x3,y3]=pt(R1,a0);
+ const am=(a0+a1)/2,[lx,ly]=pt(R2+22,am),anc=Math.abs(Math.cos(am))<.2?'middle':(Math.cos(am)>0?'start':'end');
+ h+='<g class="seg" data-i="'+i+'" tabindex="0"><path d="M'+x0+' '+y0+'A'+R2+' '+R2+' 0 0 1 '+x1+' '+y1+'L'+x2+' '+y2+'A'+R1+' '+R1+' 0 0 0 '+x3+' '+y3+'Z" fill="'+(i?'#ffffff1f':'#C9B48C')+'"/><text class="lbl" x="'+lx+'" y="'+(ly+4)+'" text-anchor="'+anc+'">'+s[0]+'</text></g>'});
+svg.innerHTML=h;const segs=[...svg.querySelectorAll('.seg')];
+function pick(i){segs.forEach((g,k)=>g.querySelector('path').setAttribute('fill',k==i?'#C9B48C':'#ffffff1f'));rtx.textContent=st[i][1]}
+segs.forEach(g=>{const i=+g.dataset.i;g.onmouseenter=g.onclick=g.onfocus=()=>pick(i)});
+let ri=0,auto=setInterval(()=>{ri=(ri+1)%N;pick(ri)},2200);svg.addEventListener('mouseenter',()=>clearInterval(auto));pick(0);
+
+/* quiz */
+const Q=[
+ {q:'¿Qué está buscando?',k:'Busco',o:['Departamento en Mérida','Departamento o villa en Tulum','Terreno en Tulum','Quiero ver todas las opciones']},
+ {q:'¿Para qué lo quiere?',k:'Lo quiero para',o:['Vivir','Invertir','Rentarlo','Vivir e invertir']},
+ {q:'¿Qué presupuesto tiene en mente?',k:'Presupuesto aproximado',o:['Menos de $2 millones','De $2 a $4 millones','Más de $4 millones','Prefiero platicarlo']},
+ {q:'¿Cuándo le gustaría comprar?',k:'Quiero comprar',o:['Lo antes posible','En los próximos 3 meses','Este año','Solo estoy explorando']}];
+const qz=document.getElementById('quiz');let s=0,an=[];
+function dq(){
+ if(s>=Q.length){const m=BASE+' '+Q.map((x,i)=>x.k+': '+an[i].toLowerCase()+'.').join(' ');
+  qz.innerHTML='<div class="qtop"><span>Listo</span><span>4 de 4</span></div><div class="qbar"><i style="width:100%"></i></div><div class="qs"><h3>Su mensaje está listo</h3><div class="msg">'+m+'</div><a class="btn" target="_blank" rel="noopener" href="'+wa(m)+'">Enviar por WhatsApp</a></div><button class="back" id="rs">Empezar de nuevo</button>';
+  document.getElementById('rs').onclick=()=>{s=0;an=[];dq()};return}
+ const c=Q[s];qz.innerHTML='<div class="qtop"><span>Cotización sin compromiso</span><span>'+(s+1)+' de 4</span></div><div class="qbar"><i style="width:'+(s/4*100+8)+'%"></i></div><div class="qs"><h3>'+c.q+'</h3><div class="opts">'+c.o.map(o=>'<button>'+o+'</button>').join('')+'</div></div>'+(s?'<button class="back" id="bk">Volver</button>':'');
+ qz.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{an[s]=b.textContent;s++;dq()});const k=document.getElementById('bk');if(k)k.onclick=()=>{s--;dq()}}
+dq();
+</script>
+</body>
+</html>
