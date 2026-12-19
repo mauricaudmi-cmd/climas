@@ -184,11 +184,11 @@ footer img{height:30px}
 #intro .cnt{font-family:var(--d);font-weight:800;font-size:clamp(46px,6vw,84px);line-height:.85;letter-spacing:-.05em;color:#C9B48C}
 #intro .cnt small{display:block;font-family:var(--s);font-weight:500;font-size:13px;letter-spacing:.04em;color:#ffffffa6;margin-top:10px}
 #intro .wd{height:1.2em;overflow:hidden;position:relative;width:min(48vw,420px);text-align:right;font-family:var(--d);font-weight:700;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.03em}
-#intro .wd span{position:absolute;right:0;transform:translateY(110%)}
+#intro .wd span{position:absolute;right:0;transform:translateY(110%);opacity:0;white-space:nowrap}
 #intro .wd span.in{animation:iwd .55s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes iwd{0%{transform:translateY(110%)}35%,70%{transform:none}100%{transform:translateY(-110%)}}
+@keyframes iwd{0%{transform:translateY(110%);opacity:0}35%,70%{transform:none;opacity:1}100%{transform:translateY(-110%);opacity:0}}
 #intro .wd span.last{animation:iwl .5s cubic-bezier(.2,.7,.2,1) forwards;color:#C9B48C}
-@keyframes iwl{to{transform:none}}
+@keyframes iwl{to{transform:none;opacity:1}}
 #intro .prog{position:absolute;left:0;bottom:0;height:3px;background:#C9B48C;width:0;animation:ipr 3s .2s linear forwards}
 @keyframes ipr{to{width:100%}}
 #intro.zoom .prog{opacity:0}
