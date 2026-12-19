@@ -166,11 +166,46 @@ footer img{height:30px}
  .bk img{min-height:240px;order:-1}
  .opts{grid-template-columns:1fr}
 }
+
+/* intro */
+.reveal{animation-play-state:paused}body.ready .reveal{animation-play-state:running}
+#intro{position:fixed;inset:0;z-index:200;pointer-events:auto}
+#intro .col{position:absolute;top:0;bottom:0;width:25.2%;background:#0B110E;transition:transform 1s cubic-bezier(.76,0,.24,1)}
+#intro .col:nth-child(1){left:0}#intro .col:nth-child(2){left:25%}#intro .col:nth-child(3){left:50%}#intro .col:nth-child(4){left:75%}
+#intro.out .col{transform:translateY(-101%)}
+#intro.out .col:nth-child(2){transition-delay:.08s}#intro.out .col:nth-child(3){transition-delay:.16s}#intro.out .col:nth-child(4){transition-delay:.24s}
+#intro .ct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;transition:opacity .45s}
+#intro.out .ct{opacity:0}
+#intro .mk{height:64px;opacity:0;transform:scale(.85);animation:imk .8s .1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes imk{to{opacity:1;transform:none}}
+#intro .ln{width:0;height:1px;background:var(--crema);margin:26px 0 22px;animation:iln 1.1s .5s cubic-bezier(.65,0,.35,1) forwards}
+@keyframes iln{to{width:min(320px,60vw)}}
+#intro .num{font-family:var(--d);font-size:clamp(96px,16vw,190px);line-height:.85;color:var(--crema);font-variant-numeric:lining-nums;opacity:0;animation:fd .5s .55s forwards}
+#intro .lb{font-size:14px;letter-spacing:.06em;color:#ffffffb3;margin-top:14px;opacity:0;animation:fd .5s .8s forwards}
+#intro .wd{height:1.3em;overflow:hidden;font-family:var(--d);font-style:italic;font-size:clamp(26px,3.4vw,40px);margin-top:26px;position:relative;width:100%}
+#intro .wd span{position:absolute;left:0;right:0;transform:translateY(110%);opacity:0}
+#intro .wd span.in{animation:iwd .62s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes iwd{0%{transform:translateY(110%);opacity:0}30%{opacity:1}70%{transform:translateY(0);opacity:1}100%{transform:translateY(-110%);opacity:0}}
+#intro .wd span.last{animation:iwl .55s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes iwl{to{transform:none;opacity:1}}
+#intro .skip{position:absolute;right:22px;bottom:22px;background:none;border:1px solid #ffffff40;color:#ffffffb3;font:500 13px var(--s);padding:8px 14px;border-radius:99px;cursor:pointer}
+#intro.gone{display:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 :focus-visible{outline:2px solid var(--crema);outline-offset:3px}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+  <div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div>
+  <div class="ct">
+    <img class="mk" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png" alt="">
+    <div class="ln"></div>
+    <div class="num" id="inum">0</div>
+    <div class="lb">años construyendo en la península de Yucatán</div>
+    <div class="wd"><span>Planeación</span><span>Diseño</span><span>Construcción</span><span class="tu">RM es tu hogar</span></div>
+  </div>
+  <button class="skip" id="iskip" type="button">Saltar intro</button>
+</div>
 
 <header class="hd" id="hd"><div class="w">
   <a class="logo" href="#"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png" alt="">RM DESARROLLOS</a>
@@ -346,6 +381,22 @@ function dq(){
  const c=Q[s];qz.innerHTML='<div class="qtop"><span>Cotización sin compromiso</span><span>'+(s+1)+' de 4</span></div><div class="qbar"><i style="width:'+(s/4*100+8)+'%"></i></div><div class="qs"><h3>'+c.q+'</h3><div class="opts">'+c.o.map(o=>'<button>'+o+'</button>').join('')+'</div></div>'+(s?'<button class="back" id="bk">Volver</button>':'');
  qz.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{an[s]=b.textContent;s++;dq()});const k=document.getElementById('bk');if(k)k.onclick=()=>{s--;dq()}}
 dq();
+</script>
+<script>
+(function(){
+ var I=document.getElementById('intro'),B=document.body,done=false;
+ function fin(){if(done)return;done=true;I.classList.add('out');setTimeout(function(){B.classList.add('ready')},350);setTimeout(function(){I.classList.add('gone')},1500)}
+ var seen=false;try{seen=sessionStorage.getItem('rmIntro')=='1';sessionStorage.setItem('rmIntro','1')}catch(e){}
+ if(seen||matchMedia('(prefers-reduced-motion:reduce)').matches){I.classList.add('gone');B.classList.add('ready');return}
+ B.style.overflow='hidden';var rel=function(){B.style.overflow=''};
+ document.getElementById('iskip').onclick=function(){fin();rel()};
+ var n=document.getElementById('inum'),t0=performance.now()+600;
+ (function f(t){var p=Math.min(Math.max((t-t0)/1100,0),1);n.textContent=Math.round(17*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0);
+ var w=I.querySelectorAll('.wd span');
+ [0,1,2].forEach(function(i){setTimeout(function(){w[i].classList.add('in')},1700+i*480)});
+ setTimeout(function(){w[3].classList.add('last')},1700+3*480);
+ setTimeout(function(){fin();rel()},4100);
+})();
 </script>
 </body>
 </html>
