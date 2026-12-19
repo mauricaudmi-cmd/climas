@@ -169,34 +169,14 @@ footer img{height:30px}
 
 /* intro */
 .reveal{animation-play-state:paused}body.ready .reveal{animation-play-state:running}
-#intro{position:fixed;inset:0;z-index:200;background:#0A0F0C;overflow:hidden;transition:background .6s .9s}
-#intro.out{background:transparent;pointer-events:none}
-#intro .stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-#intro .big{font-family:var(--d);font-weight:800;font-size:min(46vw,64vh);line-height:.8;letter-spacing:-.07em;color:transparent;
- background-image:url(https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png);background-size:cover;background-position:center;-webkit-background-clip:text;background-clip:text;
- -webkit-text-stroke:1px #C9B48C55;opacity:0;transform:scale(1.15);animation:ibg 1.2s .15s cubic-bezier(.2,.7,.2,1) forwards;
- transform-origin:50% 52%;will-change:transform;padding-right:.06em}
-@keyframes ibg{to{opacity:1;transform:scale(1)}}
-#intro.zoom .big{animation:none;opacity:1;transform:scale(28);transition:transform 1.25s cubic-bezier(.7,0,.25,1),opacity .5s .75s}
-#intro.out .big{opacity:0}
-#intro .bar{position:absolute;left:clamp(20px,4vw,56px);right:clamp(20px,4vw,56px);bottom:clamp(24px,5vh,48px);display:flex;justify-content:space-between;align-items:flex-end;color:#fff;font-family:var(--s);transition:opacity .4s}
-#intro.zoom .bar,#intro.zoom .top{opacity:0}
-#intro .cnt{font-family:var(--d);font-weight:800;font-size:clamp(46px,6vw,84px);line-height:.85;letter-spacing:-.05em;color:#C9B48C}
-#intro .cnt small{display:block;font-family:var(--s);font-weight:500;font-size:13px;letter-spacing:.04em;color:#ffffffa6;margin-top:10px}
-#intro .wd{height:1.2em;overflow:hidden;position:relative;width:min(48vw,420px);text-align:right;font-family:var(--d);font-weight:700;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.03em}
-#intro .wd span{position:absolute;right:0;transform:translateY(110%);opacity:0;white-space:nowrap}
-#intro .wd span.in{animation:iwd .55s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes iwd{0%{transform:translateY(110%);opacity:0}35%,70%{transform:none;opacity:1}100%{transform:translateY(-110%);opacity:0}}
-#intro .wd span.last{animation:iwl .5s cubic-bezier(.2,.7,.2,1) forwards;color:#C9B48C}
-@keyframes iwl{to{transform:none;opacity:1}}
-#intro .prog{position:absolute;left:0;bottom:0;height:3px;background:#C9B48C;width:0;animation:ipr 3s .2s linear forwards}
-@keyframes ipr{to{width:100%}}
-#intro.zoom .prog{opacity:0}
-#intro .top{position:absolute;top:clamp(20px,4vh,36px);left:clamp(20px,4vw,56px);right:clamp(20px,4vw,56px);display:flex;justify-content:space-between;align-items:center;color:#ffffffb3;font:500 13px var(--s);letter-spacing:.04em;transition:opacity .4s}
-#intro .top img{height:28px}
-#intro .skip{background:none;border:1px solid #ffffff40;color:#ffffffcc;font:500 13px var(--s);padding:8px 14px;border-radius:99px;cursor:pointer}
+#intro{position:fixed;inset:0;z-index:200;background:#0B100D;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
+#intro.out{transform:translateY(-100%)}
+#intro img{height:44px;opacity:0;animation:ifade .9s .2s ease forwards}
+#intro .ln{height:1px;width:0;background:#C9B48C;margin:28px 0;animation:iline 1.1s .6s cubic-bezier(.65,0,.35,1) forwards}
+#intro p{font-family:var(--s);font-weight:400;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#ffffffb3;opacity:0;animation:ifade .9s 1.1s ease forwards}
+@keyframes ifade{to{opacity:1}}
+@keyframes iline{to{width:120px}}
 #intro.gone{display:none}
-@media(max-width:700px){#intro .bar{flex-direction:column;align-items:flex-start;gap:18px}#intro .wd{text-align:left;width:90vw}#intro .wd span{right:auto;left:0}}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 :focus-visible{outline:2px solid var(--crema);outline-offset:3px}
@@ -204,13 +184,9 @@ footer img{height:30px}
 </head>
 <body>
 <div id="intro" aria-hidden="true">
-  <div class="top"><img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png" alt=""><span>Mérida · Tulum</span><button class="skip" id="iskip" type="button">Saltar intro</button></div>
-  <div class="stage"><div class="big" id="ibig">RM</div></div>
-  <div class="bar">
-    <div class="cnt"><span id="inum">0</span><small>años en la península de Yucatán</small></div>
-    <div class="wd"><span>Planeación</span><span>Diseño</span><span>Construcción</span><span class="last">RM es tu hogar</span></div>
-  </div>
-  <div class="prog"></div>
+  <img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png" alt="">
+  <div class="ln"></div>
+  <p>Mérida · Tulum</p>
 </div>
 
 <header class="hd" id="hd"><div class="w">
@@ -390,21 +366,12 @@ dq();
 </script>
 <script>
 (function(){
- var I=document.getElementById('intro'),B=document.body,done=false,P=["https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png", "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2.png", "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/CONJUNTO_VISTA-PAJARO-03-scaled.jpg", "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg", "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/catalina-1.jpg"];
- P.forEach(function(u){var im=new Image();im.src=u});
- function fin(){if(done)return;done=true;I.classList.add('zoom');setTimeout(function(){I.classList.add('out');B.classList.add('ready');B.style.overflow=''},650);setTimeout(function(){I.classList.add('gone')},1900)}
- var seen=false;try{seen=sessionStorage.getItem('rmIntro2')=='1';sessionStorage.setItem('rmIntro2','1')}catch(e){}
+ var I=document.getElementById('intro'),B=document.body,done=false;
+ function fin(){if(done)return;done=true;I.classList.add('out');B.style.overflow='';setTimeout(function(){B.classList.add('ready')},450);setTimeout(function(){I.classList.add('gone')},1300)}
+ var seen=false;try{seen=sessionStorage.getItem('rmIntro3')=='1';sessionStorage.setItem('rmIntro3','1')}catch(e){}
  if(seen||matchMedia('(prefers-reduced-motion:reduce)').matches){I.classList.add('gone');B.classList.add('ready');return}
- B.style.overflow='hidden';
- document.getElementById('iskip').onclick=fin;
- var big=document.getElementById('ibig'),k=0,iv=setInterval(function(){k=(k+1)%P.length;big.style.backgroundImage='url('+P[k]+')'},520);
- var n=document.getElementById('inum'),t0=performance.now()+300;
- (function f(t){var p=Math.min(Math.max((t-t0)/1600,0),1);n.textContent=Math.round(17*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0);
- var w=I.querySelectorAll('.wd span');
- [0,1,2].forEach(function(i){setTimeout(function(){w[i].classList.add('in')},700+i*520)});
- setTimeout(function(){w[3].classList.add('last')},2340);
- setTimeout(function(){clearInterval(iv);big.style.backgroundImage='url('+P[0]+')'},2900);
- setTimeout(fin,3300);
+ B.style.overflow='hidden';I.addEventListener('click',fin);
+ setTimeout(fin,2400);
 })();
 </script>
 </body>
