@@ -223,8 +223,7 @@ footer img{height:30px}footer nav{display:flex;gap:22px;flex-wrap:wrap}footer na
  .soc .ph{aspect-ratio:16/10}
 }
 @media(max-width:640px){
- .hd .btn{display:none}
- .hero{min-height:760px}.hero .in{padding-bottom:140px}
+
  .slides .w{grid-template-columns:1fr 1fr;gap:14px}.slides span{display:none}.slides button{padding-bottom:18px}
  .nums b{font-size:40px}.nums span{font-size:13px}
  .facts div{padding:12px}
@@ -232,15 +231,43 @@ footer img{height:30px}footer nav{display:flex;gap:22px;flex-wrap:wrap}footer na
  .steps div:before{margin-bottom:20px}
  .gal .arw{display:none}
 }
+@media(max-width:640px){
+ .hero{height:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end}
+ .hero .in{position:relative;inset:auto;padding:110px 0 26px}
+ .hero h1{font-size:clamp(30px,9.4vw,44px)}
+ .hero .tag{font-size:13px}
+ .hero .ctas .btn{width:100%}
+ .slides{position:relative}.slides b{font-size:18px}
+ .finder{padding-top:10px}
+ .info h3{font-size:42px}
+ .facts b{font-size:19px}.facts span{font-size:12px}
+ .dvh h2,.proc h2,.cz h2,.fq h2,.ct h2,.gal h2{font-size:32px}
+ .soc blockquote{font-size:22px}
+ .al .box .btn{width:100%}
+ .quiz{min-height:0}
+ .ptabs button{font-size:14px}
+}
+.mb{display:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff1f;color:inherit;cursor:pointer;place-items:center}
+.hd.solid .mb{background:#0f14110f}
+.mb svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none}
+@media(max-width:1000px){
+ .mb{display:grid}
+ .hd .btn{display:none}
+ .hd.open{background:#fff;color:var(--tinta)}.hd.open .lg img{filter:invert(1)}
+ .hd.open nav{display:flex;position:absolute;top:78px;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px clamp(20px,4vw,52px) 22px;box-shadow:0 20px 30px #0002}
+ .hd.open nav a{padding:14px 0;border-bottom:1px solid var(--linea);font-size:17px;opacity:1}
+ .hd.open nav:after{content:"";display:block}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 .ln span,.rv{transform:none;opacity:1}.hero p.lead,.hero .ctas{opacity:1}}
 </style>
 </head>
 <body>
 <header class="hd" id="hd"><div class="w">
   <a class="lg" href="#"><img src="https://middesarrollos.com/wp-content/uploads/2025/02/mid-blanco.png" alt="MID Desarrollos"></a>
-  <nav><a href="#desarrollos">Desarrollos</a><a href="#proceso">Cómo comprar</a><a href="#certeza">Por qué MID</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+  <nav id="nv"><a href="#desarrollos">Desarrollos</a><a href="#proceso">Cómo comprar</a><a href="#certeza">Por qué MID</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
   <a class="tel" href="#" data-wa="">999 322 2791</a>
   <a class="btn" href="#contacto">Consultar disponibilidad</a>
+  <button class="mb" id="mb" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
 
 <main>
@@ -462,7 +489,7 @@ footer img{height:30px}footer nav{display:flex;gap:22px;flex-wrap:wrap}footer na
 const WA='529993222791',BASE='Hola, vi la página de MID Desarrollos y quiero información.';
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa?'Hola, quiero información de '+a.dataset.wa+'.':BASE);a.target='_blank';a.rel='noopener'});
-const hd=document.getElementById('hd');const onS=()=>hd.classList.toggle('solid',scrollY>innerHeight*.8);addEventListener('scroll',onS,{passive:true});onS();
+const hd=document.getElementById('hd'),mb=document.getElementById('mb');mb.onclick=()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o)};document.querySelectorAll('#nv a').forEach(a=>a.onclick=()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded',false)});const onS=()=>hd.classList.toggle('solid',scrollY>innerHeight*.8);addEventListener('scroll',onS,{passive:true});onS();
 
 const bg=[...document.querySelectorAll('#bg>*')],sb=[...document.querySelectorAll('#slides button')],v=document.getElementById('hv');
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
