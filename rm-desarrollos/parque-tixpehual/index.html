@@ -40,7 +40,8 @@ a{color:inherit;text-decoration:none}
 section{padding:clamp(60px,9vw,120px) 0}
 .kick{font-size:15px;font-weight:600;color:var(--cenote);margin-bottom:14px}
 h2.cond{font-size:clamp(42px,7vw,100px)}
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px clamp(18px,4vw,48px) 14px;margin-top:10px;-webkit-overflow-scrolling:touch}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(clamp(18px,4vw,48px),calc((100vw - 1180px)/2 + clamp(18px,4vw,48px)));padding:34px max(clamp(18px,4vw,48px),calc((100vw - 1180px)/2 + clamp(18px,4vw,48px))) 14px;margin-top:10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#38C2BA #14251F}
+.gal::-webkit-scrollbar{height:6px}.gal::-webkit-scrollbar-track{background:#14251F}.gal::-webkit-scrollbar-thumb{background:#38C2BA}
 .gal figure{flex:0 0 min(78vw,520px);scroll-snap-align:start}
 .gal img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#14251F}
 .gal figcaption{font-size:15px;color:#e8e7e1cc;margin-top:8px;font-weight:500}
