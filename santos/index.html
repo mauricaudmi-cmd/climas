@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Servicio Eléctrico Santos", "telephone": "+528121762030", "areaServed": "Santa Catarina, Nuevo León", "address": {"@type": "PostalAddress", "addressLocality": "Santa Catarina", "addressRegion": "Nuevo León", "addressCountry": "MX"}}</script>
 <style>
-:root{--ink:#0F1B2D;--ink2:#1B2A42;--acc:#1F63D8;--acc2:#CFE0FF;--soft:#15253D;--paper:#fff;--wa:#1E8E4A;--r:18px;--hf:'Barlow Condensed',system-ui,sans-serif;--bf:'Barlow',system-ui,sans-serif}
+:root{--ink:#0F1B2D;--ink2:#1B2A42;--acc:#1F63D8;--acc2:#CFE0FF;--soft:#EEF3FB;--paper:#fff;--wa:#1E8E4A;--r:18px;--hf:'Barlow Condensed',system-ui,sans-serif;--bf:'Barlow',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{font-family:var(--bf);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:76px}
 img{display:block;max-width:100%}a{color:inherit}
@@ -174,8 +174,7 @@ html,body{overflow-x:clip}
 @keyframes szoom{to{transform:scale(1)}}
 @media(max-width:860px){.sg{display:flex;flex-direction:column}.sr{order:-1;height:230px;margin-bottom:0}.sl{padding:1.4rem 0 1.4rem}.mk{margin-top:1.6rem}}
 
-/* tema oscuro */
-body{background:var(--ink);color:#E6EDF8}
+/* tema mixto: oscuro en inicio, cotizador y cierre; claro en medio */
 .hd{background:#0A1424;box-shadow:0 2px 18px rgba(0,0,0,.5)}
 .hd .brand,.mn a{color:#fff}.mn a:hover{color:#8DB6FF}
 .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
@@ -184,16 +183,13 @@ body{background:var(--ink);color:#E6EDF8}
 .sl li:before{background-color:var(--acc)}
 .tile{background:#13233B}.tile:nth-child(odd){background:#192C49}.tile{border-right-color:rgba(255,255,255,.08)}
 .tiles{box-shadow:0 24px 60px -20px rgba(0,0,0,.7)}
-section{background:var(--ink)}
-.lead,.stat small,details p{color:#B8C6DC}
-.stat b{color:#fff}.stat{border:1px solid rgba(255,255,255,.07)}
-.rc{border:1px solid rgba(255,255,255,.07)}.rc b{color:#fff}
-.urg{color:#E6EDF8}
-details{border-bottom-color:#263A58}
-.step{border-color:#1F3454;background:#12213A}
+#cotiza{background:radial-gradient(800px 420px at 80% 10%,rgba(31,99,216,.30),transparent 70%),#0F1B2D}
+#cotiza .h2{color:#fff}#cotiza .lead{color:#B8C6DC}
 .qz{--soft:#EEF3FB;color:var(--ink)}
-.h2{color:#fff}
-.card{box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+.stat{border:1px solid #DCE6F7}
+.card{box-shadow:0 18px 40px -18px rgba(15,27,45,.45)}
+section.end{background:radial-gradient(800px 420px at 20% 0%,rgba(31,99,216,.35),transparent 70%),#0A1424}
+section.end .h2{color:#fff}
 @media(prefers-reduced-motion:reduce){.mkt,.sr img{animation:none}.sl h1 .ln{opacity:1;transform:none;animation:none}}
 </style></head><body>
 <div class="prog" id="prog"></div>
