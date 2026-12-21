@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Servicio Eléctrico Santos", "telephone": "+528121762030", "areaServed": "Santa Catarina, Nuevo León", "address": {"@type": "PostalAddress", "addressLocality": "Santa Catarina", "addressRegion": "Nuevo León", "addressCountry": "MX"}}</script>
 <style>
-:root{--ink:#0F1B2D;--ink2:#1B2A42;--acc:#1F63D8;--acc2:#CFE0FF;--soft:#F0F4FA;--paper:#fff;--wa:#1E8E4A;--r:18px;--hf:'Barlow Condensed',system-ui,sans-serif;--bf:'Barlow',system-ui,sans-serif}
+:root{--ink:#0F1B2D;--ink2:#1B2A42;--acc:#1F63D8;--acc2:#CFE0FF;--soft:#15253D;--paper:#fff;--wa:#1E8E4A;--r:18px;--hf:'Barlow Condensed',system-ui,sans-serif;--bf:'Barlow',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{font-family:var(--bf);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:76px}
 img{display:block;max-width:100%}a{color:inherit}
@@ -162,6 +162,39 @@ html,body{overflow-x:clip}
 .h2{text-transform:uppercase}
 @media(max-width:860px){body{padding-bottom:64px}.bar{background:none;box-shadow:none;backdrop-filter:none;padding:0 .8rem calc(.6rem + env(safe-area-inset-bottom));gap:.5rem;justify-content:center;pointer-events:none}.bar a{flex:none;pointer-events:auto;padding:.8rem 1.6rem;font-size:1.02rem;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.35)}.fwa{display:none}}
 @media(max-width:860px){.mn{display:none}.sg{grid-template-columns:1fr;min-height:0}.sl{padding:2.2rem 0 1.4rem}.sr{margin:0 calc(50% - 50vw);height:260px;clip-path:none}.tiles{grid-template-columns:1fr 1fr;margin-top:-1.4rem}.tile{padding:1.1rem .9rem}.rail .tr{grid-template-columns:1fr 1fr}.rail .tr img:first-child{min-height:0;height:210px;grid-row:auto}.util .ua{display:none}.hd .wrap{height:58px}.hd .brand{font-size:1.1rem}}
+
+.mk{overflow:hidden;background:var(--acc);color:#fff;padding:.85rem 0;margin-top:2.4rem}
+.mkt{display:flex;gap:1.6rem;align-items:center;width:max-content;animation:mkm 32s linear infinite;font:700 1.2rem var(--hf);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.mkt i{opacity:.55;font-style:normal}
+@keyframes mkm{to{transform:translateX(-50%)}}
+.sl h1 .ln{opacity:0;transform:translateY(36px);animation:sup .85s cubic-bezier(.2,.8,.2,1) forwards}
+.sl h1 .ln:nth-child(2){animation-delay:.12s}.sl h1 .ln:nth-child(3){animation-delay:.24s}
+@keyframes sup{to{opacity:1;transform:none}}
+.sr img{transform:scale(1.09);animation:szoom 15s ease-out forwards}
+@keyframes szoom{to{transform:scale(1)}}
+@media(max-width:860px){.sg{display:flex;flex-direction:column}.sr{order:-1;height:230px;margin-bottom:0}.sl{padding:1.4rem 0 1.4rem}.mk{margin-top:1.6rem}}
+
+/* tema oscuro */
+body{background:var(--ink);color:#E6EDF8}
+.hd{background:#0A1424;box-shadow:0 2px 18px rgba(0,0,0,.5)}
+.hd .brand,.mn a{color:#fff}.mn a:hover{color:#8DB6FF}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.sh{background:radial-gradient(900px 520px at 18% 30%,rgba(31,99,216,.28),transparent 70%),linear-gradient(180deg,#0F1B2D 0%,#0A1424 100%)}
+.sl h1{color:#fff}.sl ul{color:#D3DEF0}.trust{color:#B8C6DC}.trust b{color:#fff}
+.sl li:before{background-color:var(--acc)}
+.tile{background:#13233B}.tile:nth-child(odd){background:#192C49}.tile{border-right-color:rgba(255,255,255,.08)}
+.tiles{box-shadow:0 24px 60px -20px rgba(0,0,0,.7)}
+section{background:var(--ink)}
+.lead,.stat small,details p{color:#B8C6DC}
+.stat b{color:#fff}.stat{border:1px solid rgba(255,255,255,.07)}
+.rc{border:1px solid rgba(255,255,255,.07)}.rc b{color:#fff}
+.urg{color:#E6EDF8}
+details{border-bottom-color:#263A58}
+.step{border-color:#1F3454;background:#12213A}
+.qz{--soft:#EEF3FB;color:var(--ink)}
+.h2{color:#fff}
+.card{box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+@media(prefers-reduced-motion:reduce){.mkt,.sr img{animation:none}.sl h1 .ln{opacity:1;transform:none;animation:none}}
 </style></head><body>
 <div class="prog" id="prog"></div>
 <div class="util"><div class="wrap"><span>● Lun a Sáb · 8:00 a 17:00</span><span class="ua">Av. Perimetral Nte. 223, Mártires de Cananea, 66365 Cdad. Santa Catarina, N.L.</span><a href="tel:+528121762030">Tel. 81 2176 2030</a></div></div>
@@ -176,6 +209,7 @@ html,body{overflow-x:clip}
 <div class="trust"><b>★ 4.8</b> en Google · 10 reseñas</div></div>
 <div class="sr"><img fetchpriority=high  src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7p8PP3GaW_NFUNjxpDDox8QfFWTr-_2xG2lI9wQhCaCYFO73GmE1OqRXzGBMm26LnVYTuMvlJJfPzxTrmq1OU8ptxc7fICBA7K3RkG7ne3RcIDgVeF23vIUa2-QaMmnxlYIK4A=w1400" alt="Servicio Eléctrico Santos" width="1600" height="1000"></div></div>
 <div class="wrap tiles"><a class="tile" href="#cotiza" data-s="Cambio de acometida"><i><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></i><b>Cambio de acometida</b><small>mufa para su casa</small></a><a class="tile" href="#cotiza" data-s="Instalación eléctrica"><i><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 7h3v4H8zm5 0h3v4h-3zM8 14h3v4H8zm5 0h3v4h-3z"/></svg></i><b>Tableros</b><small>y centros de carga</small></a><a class="tile" href="#cotiza" data-s="Instalación eléctrica"><i><svg viewBox="0 0 24 24"><path d="M8 2v5M16 2v5M6 7h12v4a6 6 0 0 1-12 0zM12 17v5"/></svg></i><b>Casas y negocios</b><small>contactos, cableado</small></a><a class="tile" href="#cotiza" data-s="Cámaras o minisplit"><i><svg viewBox="0 0 24 24"><path d="M3 8h12v8H3zM15 11l6-3v8l-6-3M7 20h4"/></svg></i><b>Cámaras y minisplit</b><small>instalación y mantenimiento</small></a></div></section>
+<div class="mk" aria-hidden="true"><div class="mkt"><span>Instalaciones eléctricas</span><i>/</i><span>Cambio de acometida</span><i>/</i><span>Tableros y centros de carga</span><i>/</i><span>Cámaras de seguridad</span><i>/</i><span>Mantenimiento a minisplit</span><i>/</i><span>4.8 ★ en Google</span><i>/</i><span>Instalaciones eléctricas</span><i>/</i><span>Cambio de acometida</span><i>/</i><span>Tableros y centros de carga</span><i>/</i><span>Cámaras de seguridad</span><i>/</i><span>Mantenimiento a minisplit</span><i>/</i><span>4.8 ★ en Google</span><i>/</i></div></div>
 <section id="servicios"><div class="wrap rev">
 <h2 class="h2">Servicio eléctrico para su casa o negocio</h2><p class="lead">Hacemos instalaciones eléctricas en Santa Catarina, Nuevo León. Nuestros clientes destacan la puntualidad, la calidad y el precio de nuestro trabajo.</p>
 <div class="stats"><div class="stat"><b data-n="4.8" data-d="1">0</b><small>en Google</small></div><div class="stat"><b data-n="10">0</b><small>reseñas reales</small></div><div class="stat"><b>30+</b><small>años en la profesión</small></div></div>
