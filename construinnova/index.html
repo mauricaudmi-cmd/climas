@@ -73,16 +73,12 @@ h1 .ln:nth-child(2)>span{animation-delay:.12s}h1 .ln:nth-child(3)>span{animation
 /* antes y después */
 .tabs{display:inline-flex;background:var(--niebla);border-radius:var(--r);padding:5px}
 .tabs button{font:700 1rem var(--d);padding:.75rem 1.2rem;border-radius:7px;transition:.2s;white-space:nowrap}.tabs [aria-selected=true]{background:var(--noche);color:#fff}
-.st{position:relative}
-.sl{--p:50%;position:relative;overflow:hidden;border-radius:16px;background:var(--niebla);touch-action:pan-y;aspect-ratio:1280/561}
-.two{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}.two .sl{aspect-ratio:5/4;--p:56%}.two .pn{border-radius:16px;padding:clamp(1.6rem,3.2vw,3rem);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.pn h3{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:1.3rem}.pn .btn{margin-top:1.8rem}[role=tabpanel][hidden]{display:none}[role=tabpanel].on{animation:fi .5s}@keyframes fi{from{opacity:0}}
-.sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
-.sl .b{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
-.sl input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
-.sl i{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
-.sl i:after{content:"";position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:var(--amb) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230C1B29' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.35)}
-.sl:has(:focus-visible){outline:3px solid #2C7BE0;outline-offset:3px}
-.sl b{position:absolute;top:1.1rem;padding:.35rem .85rem;border-radius:7px;font:700 .98rem var(--d);background:var(--noche);color:#fff;pointer-events:none}.sl .a1{left:1.1rem}.sl .a2{right:1.1rem}.sl .a2:not(.n),.sl .w{background:#fff;color:var(--noche)}
+[role=tabpanel][hidden]{display:none}[role=tabpanel].on{animation:fi .5s}@keyframes fi{from{opacity:0}}
+.ad{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,32px)}
+.lado h3{font-size:1.5rem;font-weight:700;padding-bottom:.8rem;margin-bottom:1rem;border-bottom:3px solid var(--linea);color:var(--gris)}
+.de h3{color:var(--noche);border-color:var(--amb)}
+.lado>div{display:grid;gap:12px}.alto{grid-template-columns:1fr 1fr}
+.lado img{width:100%;object-fit:cover;border-radius:12px}.ancho img{aspect-ratio:2.1}.alto img{aspect-ratio:1/2}
 .cap{margin-top:1rem;color:var(--gris)}
 
 /* servicios */
@@ -160,16 +156,18 @@ details p{color:var(--gris);padding:0 3rem 1.5rem 0;max-width:42rem}
  h1{font-size:clamp(2.4rem,11.2vw,3.8rem)}.hero .lead{font-size:1.08rem;line-height:1.5;margin:1rem 0 1.4rem}.hero .btn{width:100%}.hero .tel{display:none}.gg{margin-top:1.2rem}
  .fj{grid-template-columns:1fr 1fr;padding:.6rem var(--m)}.fj div{padding:1.2rem 0 1.2rem 1.1rem}.fj div:nth-child(odd){padding-left:0;border:0}.fj span{font-size:.98rem;line-height:1.35;display:block}
  .hd{flex-direction:column;align-items:flex-start}
- .two{grid-template-columns:minmax(0,1fr)}.sl{aspect-ratio:1/1.02;border-radius:12px}.sl i:after{width:52px;height:52px;margin:-26px}
+ .ad{grid-template-columns:minmax(0,1fr);gap:1.8rem}.lado h3{font-size:1.3rem;padding-bottom:.6rem;margin-bottom:.8rem}.lado>div{gap:8px}.ancho img{aspect-ratio:1.9}
  .tabs{width:100%}.tabs button{flex:1;padding:.75rem .5rem}
  .sv{grid-template-columns:1fr 1fr;grid-auto-rows:225px;gap:10px}.sv a:first-child{grid-area:span 1/span 2}.sv a:nth-child(n+6){grid-column:span 1}
  .sv div{padding:1rem}.sv h3{font-size:1.16rem;hyphens:manual}.sv a p{font-size:.95rem;line-height:1.35}.sv a:nth-child(n+2) p{display:none}
  .pr ol{grid-template-columns:1fr;gap:1.6rem}.pr{padding-top:9rem}.pr>img{height:62%;object-position:52% 30%}.pr:after{background:linear-gradient(180deg,rgba(12,27,41,.2),rgba(12,27,41,.6) 22%,var(--noche) 58%)}
  .ops2 article{padding:1.5rem}.ops2 p{font-size:1.15rem}
  .qz,.fq,.fin{grid-template-columns:minmax(0,1fr)}.ops{grid-template-columns:minmax(0,1fr);gap:.55rem}.ops button{padding:.85rem 1rem}
- .inf{grid-template-columns:1fr;margin-top:2.4rem}.fin{padding-bottom:6.5rem}
- .bot{position:fixed;z-index:30;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.7fr;gap:.6rem;padding:.65rem 5vw calc(.65rem + env(safe-area-inset-bottom));background:var(--noche);transform:translateY(110%);visibility:hidden;transition:transform .35s var(--e)}
- .bot.s{transform:none;visibility:visible}.bot .btn{padding:.95rem .5rem}.bot .c{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+ .inf{grid-template-columns:1fr;margin-top:2.4rem}.fin{padding-bottom:3.5rem}
+ .bot{position:fixed;z-index:30;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;gap:10px;opacity:0;transform:translateY(16px);visibility:hidden;transition:opacity .25s,transform .3s var(--e),visibility 0s .3s}
+ .bot.s{opacity:1;transform:none;visibility:visible;transition-delay:0s}
+ .bot a{height:50px;border-radius:25px;display:flex;align-items:center;justify-content:center;gap:.5rem;text-decoration:none;font:700 1rem var(--d);color:var(--noche);box-shadow:0 6px 20px rgba(12,27,41,.22)}
+ .bot .c{width:50px;background:#fff}.bot .w{background:var(--amb);padding:0 1.25rem 0 1rem}.bot svg{width:22px;height:22px}.bot .w svg{fill:currentColor}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.mq{overflow-x:auto}.mq div{animation:none}}
 
@@ -217,12 +215,11 @@ html{scroll-padding-top:24px}
 </section>
 
 <section class="sec" id="trabajos">
- <div class="hd rv"><h2 data-en="Drag to see the change">Deslice y vea el cambio</h2>
+ <div class="hd rv"><h2 data-en="Before and after">Así estaba y así quedó</h2>
   <div class="tabs" role="tablist" aria-label="Obras"><button type="button" role="tab" aria-selected="true" aria-controls="o0" data-en="Carport and office">Cochera y oficina</button><button type="button" role="tab" aria-selected="false" aria-controls="o1" data-en="Bathroom in Centro">Baño en el Centro</button></div></div>
  <div class="rv">
-  <div class="sl on" id="o0" role="tabpanel"><picture><source media="(max-width:899px)" srcset="img/cochera-despues-m.webp"><img src="img/cochera-despues.webp" alt="Cochera techada con iluminación y muro de oficina" loading="lazy"></picture><picture><source media="(max-width:899px)" srcset="img/cochera-antes-m.webp"><img class="b" src="img/cochera-antes.webp" alt="El mismo espacio antes, sin techo" loading="lazy"></picture><i></i><b class="a1" data-en="Before">Antes</b><b class="a2" data-en="After">Después</b><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de la cochera"></div>
-  <div class="two" id="o1" role="tabpanel" hidden><div class="sl"><img src="img/bano-antes.webp" alt="El baño antes de la remodelación" loading="lazy"><img class="b" src="img/bano-despues.webp" alt="El mismo baño remodelado, con lavabo y cubierta nuevos" loading="lazy"><i></i><b class="a1 w" data-en="After">Después</b><b class="a2 n" data-en="Before">Antes</b><input type="range" min="0" max="100" value="56" aria-label="Comparar después y antes del baño"></div>
-  <div class="dk pn"><h3 data-en="Same mirror, new bathroom">El mismo espejo, otro baño</h3><ul class="ck"><li data-en="New sink and counter">Lavabo y cubierta nuevos</li><li data-en="Shower with new wall finish">Regadera con recubrimiento nuevo</li><li data-en="New floor throughout">Piso nuevo en todo el baño</li></ul><button type="button" class="btn" id="qb" data-en="Get a quote for my bathroom">Cotizar mi baño</button></div></div>
+  <div class="ad on" id="o0" role="tabpanel"><div class="lado an"><h3 data-en="Before">Antes</h3><div class="ancho"><img src="img/cochera1-antes.webp" alt="Patio de entrada sin techo y con piso manchado" loading="lazy"><img src="img/cochera2-antes.webp" alt="Fachada con reja, sin techo" loading="lazy"></div></div><div class="lado de"><h3 data-en="After">Después</h3><div class="ancho"><img src="img/cochera1-despues.webp" alt="Cochera techada, con luces y muro de oficina" loading="lazy"><img src="img/cochera2-despues.webp" alt="Fachada con cochera techada e iluminada" loading="lazy"></div></div></div>
+  <div class="ad" id="o1" role="tabpanel" hidden><div class="lado an"><h3 data-en="Before">Antes</h3><div class="alto"><img src="img/bano1-antes.webp" alt="Regadera con azulejo viejo" loading="lazy"><img src="img/bano2-antes.webp" alt="Baño con azulejo blanco y lavabo desmontado" loading="lazy"></div></div><div class="lado de"><h3 data-en="After">Después</h3><div class="alto"><img src="img/bano1-despues.webp" alt="Regadera con recubrimiento gris y regadera de techo" loading="lazy"><img src="img/bano2-despues.webp" alt="Baño con cubierta, lavabo y piso nuevos" loading="lazy"></div></div></div>
   <p class="cap" id="cap"></p>
  </div>
 </section>
@@ -272,7 +269,7 @@ html{scroll-padding-top:24px}
  <div><strong data-en="Follow us">Síganos</strong><a href="https://www.instagram.com/construinnovamerida/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/profile.php?id=100057821762725" target="_blank" rel="noopener">Facebook</a></div></div></div>
  <div class="map"><iframe title="Mapa de Construinnova Mérida" loading="lazy" src="https://maps.google.com/maps?cid=7111589807222424660&output=embed"></iframe></div>
 </footer>
-<div class="bot dk" id="bot"><a class="btn c" href="tel:+529994089137" data-en="Call">Llamar</a><a class="btn" data-wa href="https://wa.me/529994089137"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a></div>
+<div class="bot" id="bot"><a class="c" href="tel:+529994089137" aria-label="Llamar al 999 408 9137"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.500v2.800a1.900 1.900 0 0 1-2.100 1.900A18.500 18.500 0 0 1 2.800 5.100 1.900 1.900 0 0 1 4.700 3h2.800a1.900 1.900 0 0 1 1.900 1.600c.1.900.3 1.800.6 2.600a1.900 1.900 0 0 1-.4 2L8.400 10.400a15 15 0 0 0 5.200 5.200l1.200-1.200a1.900 1.900 0 0 1 2-.4c.8.3 1.700.5 2.600.6a1.900 1.900 0 0 1 1.600 1.900z"/></svg></a><a class="w" data-wa href="https://wa.me/529994089137"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a></div>
 <script>
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],WA='https://wa.me/529994089137?text=';
@@ -316,9 +313,7 @@ function lang(l,save){L=l;document.documentElement.lang=l==='en'?'en':'es-MX';
 $$('.lang button').forEach(b=>b.onclick=()=>lang(b.dataset.l,1));
 function go(i){A[0]=i;step=1;qz();$('#cotizar').scrollIntoView();$('#qs legend').focus({preventScroll:true})}
 /* antes y después */
-$$('.sl input').forEach(r=>r.oninput=()=>r.parentNode.style.setProperty('--p',r.value+'%'));
 $$('.tabs button').forEach((b,i,all)=>{b.onclick=()=>{tab=i;all.forEach((x,k)=>x.setAttribute('aria-selected',k===i));$$('[role=tabpanel]').forEach((s,k)=>{s.hidden=k!==i;s.classList.toggle('on',k===i)});$('#cap').textContent=T(CAP[i])};b.onkeydown=e=>{if(/Arrow(Left|Right)/.test(e.key)){const n=all[1-i];n.click();n.focus()}}});
-$('#qb').onclick=()=>go(0);
 /* tira */
 const im=['aluminio','celosia','excavacion','panel','fachada','muro','piedra','azotea-m','cocina'].map(n=>`<img src="img/${n}.webp" alt="" loading="lazy">`).join('');$('#mq').innerHTML=`<div>${still?im:im+im}</div>`;$('#mq').onclick=e=>e.currentTarget.classList.toggle('stop');
 /* opiniones */
@@ -341,7 +336,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
  if(!t.dataset.n){t.classList.add('in');return}if(still)return;
  const n=+t.dataset.n,d=+t.dataset.f||0,s=t.dataset.s||'',a=performance.now();(function k(q){const p=Math.min(1,Math.max(0,(q-a)/1100)),v=n*(1-(1-p)**3);t.textContent=v.toFixed(d)+s;if(p<1)requestAnimationFrame(k)})(a)}),{threshold:.15});
 $$('.rv,[data-n]').forEach(e=>io.observe(e));
-let y0=scrollY;const sc=()=>{const y=scrollY,c=$('#nav').classList;c.toggle('s',y>40);if(Math.abs(y-y0)>6){c.toggle('h',y>y0&&y>160);y0=y}$('#bot').classList.toggle('s',scrollY>innerHeight*.7)};addEventListener('scroll',sc,{passive:true});sc();
+let y0=scrollY;const sc=()=>{const y=scrollY,c=$('#nav').classList;c.toggle('s',y>40);if(Math.abs(y-y0)>6){c.toggle('h',y>y0&&y>160);y0=y}const v=q=>{const b=$(q).getBoundingClientRect();return b.top<innerHeight*.75&&b.bottom>innerHeight*.25};$('#bot').classList.toggle('s',y>innerHeight*.8&&!v('#cotizar')&&!v('.fin'))};addEventListener('scroll',sc,{passive:true});sc();
 let l;try{l=localStorage.getItem('ci-l')}catch(e){}
 lang(l||(/^en/i.test(navigator.language)?'en':'es'));
 })();
