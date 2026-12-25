@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>ADCOR Seguros y Fianzas | Administración y control de riesgos en Mérida</title>
+<meta name="description" content="Seguros y fianzas en Mérida, Yucatán. Le explicamos cada cobertura y le cotizamos sin compromiso.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a1a2f;--ink2:#31405a;--bg:#f3f5f8;--line:#d5dce6;--blue:#1b4fd8;--brass:#b98a2e;--wa:#18a357;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.55 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;padding-bottom:78px}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 5vw;background:rgba(243,245,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:1.5rem;text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.logo i{width:30px;height:30px;border-radius:50%;border:3px solid var(--ink);position:relative;display:block}
+.logo i:after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--brass)}
+.logo small{display:block;font:500 .68rem "Instrument Sans";letter-spacing:.04em;color:var(--ink2);margin-top:3px}
+nav{display:flex;gap:28px;font-weight:500;font-size:.95rem}
+nav a{text-decoration:none;color:var(--ink2)}nav a:hover{color:var(--ink)}
+.pill{background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:11px 20px;border-radius:99px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center;padding:7vh 5vw 8vh;max-width:1280px;margin:auto;min-height:calc(100svh - 70px)}
+.eyebrow{font-weight:600;font-size:.9rem;color:var(--blue);margin-bottom:18px}
+h1{font-size:clamp(2.6rem,6.2vw,5.4rem);line-height:.98;font-weight:800}
+h1 span{display:block;overflow:hidden}h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+h1 span:nth-child(2) i{animation-delay:.12s}h1 span:nth-child(3) i{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.sub{font-size:1.2rem;color:var(--ink2);max-width:34em;margin:26px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.wb{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:99px;font-size:1.05rem;animation:pulse 2.6s infinite}
+.wb:before{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.ghost{display:inline-flex;align-items:center;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:99px;border:1.5px solid var(--ink)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(24,163,87,.45)}70%{box-shadow:0 0 0 16px rgba(24,163,87,0)}100%{box-shadow:0 0 0 0 rgba(24,163,87,0)}}
+.map{position:relative;aspect-ratio:1;max-width:560px;width:100%;margin-inline:auto}
+.map svg{width:100%;height:100%;overflow:visible}
+.ring{fill:none;stroke:var(--ink);stroke-width:1.2;opacity:.9}
+.ring.d{stroke-dasharray:3 7;opacity:.5}
+.sweep{transform-origin:250px 250px;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lab{font:600 15px "Bricolage Grotesque";fill:var(--ink)}
+.lab2{font:500 12px "Instrument Sans";fill:var(--ink2)}
+.node{fill:var(--card);stroke:var(--ink);stroke-width:2}
+.node.c{fill:var(--brass);stroke:var(--ink)}
+section{padding:11vh 5vw;max-width:1280px;margin:auto}
+.head{display:grid;grid-template-columns:1fr 1.2fr;gap:4vw;align-items:end;margin-bottom:46px}
+h2{font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.02;font-weight:800}
+.head p{color:var(--ink2);font-size:1.1rem}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.col{padding:26px 24px 30px 0;border-right:1px solid var(--line);margin-right:24px}
+.col:last-child{border:0;margin:0}
+.col h3{font-size:1.5rem;margin-bottom:12px}
+.col p{color:var(--ink2);font-size:1rem;margin-bottom:18px}
+.col ul{list-style:none;font-weight:500}
+.col li{padding:9px 0;border-top:1px solid var(--line)}
+.col a{display:inline-block;margin-top:18px;color:var(--blue);font-weight:600;text-decoration:none}
+.dark{background:var(--ink);color:#fff;max-width:none;border-radius:0}
+.dark>div{max-width:1280px;margin:auto;display:grid;grid-template-columns:1fr 1.1fr;gap:5vw;align-items:start}
+.dark h2{color:#fff}.dark .lead{color:#b9c4d6;margin-top:18px;font-size:1.1rem}
+.qz{background:#fff;color:var(--ink);border-radius:22px;padding:30px;min-height:380px}
+.qz h3{font-size:1.5rem;margin-bottom:6px}
+.bar{height:5px;background:var(--line);border-radius:9px;margin:14px 0 22px;overflow:hidden}.bar b{display:block;height:100%;width:0;background:var(--blue);transition:width .4s}
+.opts{display:grid;gap:10px}
+.opts button{font:600 1rem "Instrument Sans";text-align:left;padding:15px 18px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;transition:.18s}
+.opts button:hover{border-color:var(--blue);transform:translateX(4px)}
+.qz .step{animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.qz .wb{margin-top:18px;animation:none}
+.qz small{display:block;color:var(--ink2);margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;border-top:2px solid var(--ink);list-style:none}
+.steps li{padding:24px 24px 0 0;counter-increment:s}
+.steps li:before{content:counter(s);font:800 3.2rem "Bricolage Grotesque";color:var(--brass);line-height:1;display:block;margin-bottom:12px}
+.steps h3{font-size:1.25rem;margin-bottom:8px}.steps p{color:var(--ink2);font-size:1rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:5vw;border-top:2px solid var(--ink)}
+.visit dl{display:grid;grid-template-columns:110px 1fr;gap:14px 16px;margin-top:26px}
+.visit dt{color:var(--ink2);font-weight:500}.visit dd{font-weight:600}
+.visit dd a{text-decoration:none;border-bottom:1.5px solid var(--line)}
+.fin{background:var(--brass);color:var(--ink);border-radius:26px;padding:7vh 5vw;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin:0 5vw}
+.fin h2{max-width:14em}.fin .wb{background:var(--ink)}.fin .wb:before{background:#fff}.fin .wb{animation:none}
+footer{padding:44px 5vw 20px;color:var(--ink2);font-size:.92rem;max-width:1280px;margin:auto}
+.fl{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(243,245,248,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.fl a{flex:1;text-align:center;text-decoration:none;font-weight:600;padding:14px;border-radius:99px}
+.fl a:first-child{background:var(--wa);color:#fff;flex:1.4}.fl a+a{border:1.5px solid var(--ink)}
+@media(max-width:900px){nav{display:none}.hero{grid-template-columns:1fr;min-height:0;padding-top:5vh}.map{max-width:420px}.head,.dark>div,.visit{grid-template-columns:1fr}.cols,.steps{grid-template-columns:1fr 1fr}.col{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}section{padding:8vh 5vw}.wb,.ghost{width:100%;justify-content:center}}
+@media(max-width:560px){.cols,.steps{grid-template-columns:1fr}.pill{padding:10px 14px}.logo small{display:none}.qz{padding:22px}.visit dl{grid-template-columns:88px 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 span i{transform:none}}
+</style></head><body>
+<header><a class="logo" href="#"><i></i><span>ADCOR<small>Seguros y Fianzas</small></span></a>
+<nav><a href="#protegemos">Qué protegemos</a><a href="#cotizar">Cotizar</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a></nav>
+<a class="pill" href="https://wa.me/529999021896?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20un%20seguro.">Cotizar</a></header>
+
+<main>
+<div class="hero">
+<div>
+<p class="eyebrow">Seguros y fianzas · Mérida, Yucatán</p>
+<h1><span><i>Administración</i></span><span><i>y control</i></span><span><i>de riesgos.</i></span></h1>
+<p class="sub">Revisamos lo que usted tiene que proteger, le explicamos cada cobertura en palabras claras y le cotizamos sin compromiso.</p>
+<div class="cta"><a class="wb" href="https://wa.me/529999021896?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20un%20seguro.">Cotizar por WhatsApp</a><a class="ghost" href="tel:+529999021896">Llamar 999 902 1896</a></div>
+</div>
+<div class="map" aria-label="Mapa de lo que protegemos: personas, patrimonio, negocio y obligaciones">
+<svg viewBox="0 0 500 500" role="img"><title>Mapa de riesgos</title>
+<circle class="ring" cx="250" cy="250" r="230"/><circle class="ring d" cx="250" cy="250" r="170"/><circle class="ring" cx="250" cy="250" r="110"/><circle class="ring d" cx="250" cy="250" r="50"/>
+<line class="ring d" x1="250" y1="20" x2="250" y2="480"/><line class="ring d" x1="20" y1="250" x2="480" y2="250"/>
+<g class="sweep"><path d="M250 250 L250 20 A230 230 0 0 1 413 87 Z" fill="#1b4fd8" opacity=".12"/></g>
+<circle class="node c" cx="250" cy="250" r="16"/>
+<circle class="node" cx="250" cy="80" r="9"/><text class="lab" x="268" y="76">Personas</text><text class="lab2" x="268" y="92">Vida y salud</text>
+<circle class="node" cx="420" cy="250" r="9"/><text class="lab" x="330" y="228">Patrimonio</text><text class="lab2" x="330" y="244">Auto y hogar</text>
+<circle class="node" cx="250" cy="420" r="9"/><text class="lab" x="268" y="416">Su negocio</text><text class="lab2" x="268" y="432">Empresa</text>
+<circle class="node" cx="80" cy="250" r="9"/><text class="lab" x="40" y="228">Obligaciones</text><text class="lab2" x="40" y="244">Fianzas</text>
+</svg></div>
+</div>
+
+<section id="protegemos">
+<div class="head"><h2>Qué podemos proteger para usted</h2><p>Cuéntenos su situación y le armamos una cotización a la medida. Si lo que busca no está aquí, pregúntenos igual.</p></div>
+<div class="cols">
+<div class="col"><h3>Personas</h3><p>Para que una enfermedad o una falta no desequilibre a su familia.</p><ul><li>Seguro de vida</li><li>Gastos médicos</li></ul><a href="#cotizar">Cotizar →</a></div>
+<div class="col"><h3>Patrimonio</h3><p>Lo que usted ya construyó y usa todos los días.</p><ul><li>Seguro de auto</li><li>Seguro de hogar</li></ul><a href="#cotizar">Cotizar →</a></div>
+<div class="col"><h3>Su negocio</h3><p>Para que un imprevisto no detenga su operación.</p><ul><li>Seguros para empresas</li></ul><a href="#cotizar">Cotizar →</a></div>
+<div class="col"><h3>Obligaciones</h3><p>Cuando un contrato o un trámite le pide una garantía.</p><ul><li>Fianzas</li></ul><a href="#cotizar">Cotizar →</a></div>
+</div></section>
+
+<section class="dark" id="cotizar"><div>
+<div><h2>Cotice en cuatro preguntas</h2><p class="lead">Conteste y le armamos el mensaje. Usted solo le da enviar por WhatsApp y le respondemos nosotros.</p></div>
+<div class="qz" id="q"></div>
+</div></section>
+
+<section id="proceso">
+<div class="head"><h2>Así trabajamos con usted</h2><p>Sin letras chiquitas ni prisa: queremos que sepa exactamente qué está contratando.</p></div>
+<ol class="steps">
+<li><h3>Platicamos</h3><p>Nos cuenta qué quiere proteger y qué le preocupa.</p></li>
+<li><h3>Comparamos</h3><p>Le mostramos opciones y lo que cubre cada una.</p></li>
+<li><h3>Le explicamos</h3><p>Resolvemos sus dudas de la póliza antes de que contrate.</p></li>
+<li><h3>Contrata tranquilo</h3><p>Usted decide cuando ya tiene todo claro.</p></li>
+</ol></section>
+
+<section id="contacto"><div class="visit">
+<div style="padding-top:26px"><h2>Escríbanos o visítenos</h2>
+<dl><dt>Dirección</dt><dd>Calle 16 #65 por 9 y 11, Col. México Norte, Mérida, Yucatán</dd>
+<dt>Teléfonos</dt><dd><a href="tel:+529999021896">999 902 1896</a><br><a href="tel:+529993154011">999 315 4011</a></dd>
+<dt>Correo</dt><dd><a href="mailto:adcorsegurosmx@gmail.com">adcorsegurosmx@gmail.com</a></dd>
+<dt>Instagram</dt><dd><a href="https://www.instagram.com/adcor_seguros/" rel="noopener">@adcor_seguros</a></dd></dl></div>
+<div style="padding-top:26px"><h2>¿Tiene dudas de un seguro?</h2><p style="color:var(--ink2);margin:16px 0 26px;font-size:1.1rem">Mándenos un mensaje y le contestamos con gusto, sin compromiso.</p><div class="cta"><a class="wb" href="https://wa.me/529999021896?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Tengo%20una%20duda%20sobre%20un%20seguro.">WhatsApp</a><a class="ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Calle%2016%2065%20M%C3%A9xico%20Norte%20M%C3%A9rida%20Yucat%C3%A1n">Cómo llegar</a></div></div>
+</div></section>
+
+<div class="fin"><h2>Proteja hoy lo que más le importa.</h2><a class="wb" href="https://wa.me/529999021896?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20un%20seguro.">Cotizar por WhatsApp</a></div>
+</main>
+<footer><b>ADCOR Seguros y Fianzas</b> · Mérida, Yucatán</footer>
+<div class="fl"><a href="https://wa.me/529999021896?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20un%20seguro.">WhatsApp</a><a href="tel:+529999021896">Llamar</a></div>
+<script>
+const N='529999021896';
+const Q=[["¿Qué quiere asegurar?",["Mi auto","Mi casa","Mi salud o mi vida","Mi negocio","Una fianza"]],["¿Para quién es?",["Para mí o mi familia","Para mi empresa"]],["¿Ya tiene póliza?",["Sí, quiero comparar","No, es la primera"]],["¿Para cuándo lo necesita?",["Lo antes posible","Este mes","Solo estoy cotizando"]]];
+const box=document.getElementById('q');let i=0,a=[];
+function draw(){
+ if(i>=Q.length){
+  const m=`Hola, vi su página. Quiero cotizar: ${a[0]}. Es ${a[1].toLowerCase()}. ¿Ya tiene póliza?: ${a[2]}. Lo necesito: ${a[3].toLowerCase()}.`;
+  box.innerHTML=`<div class="step"><h3>Listo, ya armamos su mensaje</h3><div class="bar"><b style="width:100%"></b></div><p>${m}</p><a class="wb" href="https://wa.me/${N}?text=${encodeURIComponent(m)}">Enviar por WhatsApp</a><small><a href="#cotizar" id="rs" style="color:var(--blue)">Empezar de nuevo</a></small></div>`;
+  document.getElementById('rs').onclick=e=>{e.preventDefault();i=0;a=[];draw()};return}
+ const [t,o]=Q[i];
+ box.innerHTML=`<div class="step"><small style="margin:0 0 4px">Pregunta ${i+1} de ${Q.length}</small><h3>${t}</h3><div class="bar"><b style="width:${i/Q.length*100}%"></b></div><div class="opts">${o.map((x,k)=>`<button data-k="${k}">${x}</button>`).join('')}</div></div>`;
+ requestAnimationFrame(()=>{box.querySelector('.bar b').style.width=((i+1)/Q.length*100)+'%'});
+ box.querySelectorAll('button').forEach(b=>b.onclick=()=>{a.push(o[b.dataset.k]);i++;draw()});
+}
+draw();
+</script>
+</body></html>
